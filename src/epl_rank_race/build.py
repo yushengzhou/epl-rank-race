@@ -85,6 +85,7 @@ def season_payload(
                 "pts": d["c_pts"].tolist(),
                 "gd": d["c_gd"].tolist(),
                 "xpts": [round(x, 2) for x in d["c_xp"]],
+                "adj": d["adj"].astype(int).tolist(),
                 "xpos": d["xpos"].tolist(),
                 "ht_pos": h["pos"].tolist(),
                 "ht_pts": h["c_pts"].tolist(),

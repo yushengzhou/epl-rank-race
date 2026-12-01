@@ -83,3 +83,20 @@ def test_ratings_reproduce_market_probabilities(season_matches):
     assert np.abs(p - q).mean() < 0.05
     r = pd.Series(theta[:20], index=teams)
     assert r["Liverpool"] > r["Southampton"]
+
+
+def test_deduction_enters_fate_band_only_from_its_date(season_matches):
+    """Everton's 2023-24 deduction (17 Nov 2023) must not leak into earlier cut-offs."""
+    s = SEASONS["2023-24"]
+    m = season_matches["2023-24"]
+    announced = pd.Timestamp("2023-11-17")
+    until = pd.Timestamp("2023-12-03")
+    with_adj = fate_by_cutoff(m, s.cl_places, s.relegated, s.adjustments, n_sims=SIMS, until=until)
+    without = fate_by_cutoff(m, s.cl_places, s.relegated, (), n_sims=SIMS, until=until)
+    before = [k for k in with_adj if k < announced]
+    after = [k for k in with_adj if k >= announced]
+    assert before and after
+    for k in before:
+        assert with_adj[k] == without[k], f"deduction visible at {k}"
+    first = after[0]
+    assert with_adj[first][1]["Everton"] > without[first][1]["Everton"]

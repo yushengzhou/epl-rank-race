@@ -76,7 +76,8 @@ def build_table(
 
     Returns one row per (club, round) with cumulative points (``c_pts``, after
     any points adjustment in force on that match date), ``c_gd``, ``c_gf``,
-    ``c_xp`` (expected points) and the ranks ``pos`` and ``xpos``.
+    ``c_xp`` (market-expected points, with the same adjustments as ``c_pts``;
+    ``c_xp_pitch`` without them) and the ranks ``pos`` and ``xpos``.
     """
     g = club_matches(m, half_time=half_time)
     for c in ["pts", "gf", "ga", "xp", "sot"]:
@@ -87,6 +88,10 @@ def build_table(
         g["c_pts"] = g["c_pts"] + g["adj"]
     else:
         g["adj"] = 0
+    # expected points carry the same deductions, so actual minus expected is
+    # always the on-pitch over- or under-performance
+    g["c_xp_pitch"] = g["c_xp"]
+    g["c_xp"] = g["c_xp"] + g["adj"]
     g = rank_rounds(g)
     return g.sort_values(["club", "round"]).reset_index(drop=True)
 

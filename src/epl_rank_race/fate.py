@@ -13,7 +13,8 @@ the cut-off are used:
    own odds are never read: they did not exist yet at the cut-off).
 3. Simulate the rest of the season ``n_sims`` times from the current table
    (points, including any deduction already in force, and goal difference).
-   Ties on points are broken by current goal difference, then at random.
+   Ties on points are broken by current goal difference, then current goals
+   scored, then at random (goals in the simulated matches are not modelled).
 
 The random numbers for a cut-off are seeded from (seed, cut-off index) and the
 number of remaining fixtures, none of which depend on results, so changing a
@@ -116,11 +117,14 @@ def fate_by_cutoff(
 
         pts = np.zeros(n)
         gd = np.zeros(n)
+        gf = np.zeros(n)
         h, a = hg[done], ag[done]
         np.add.at(pts, hi_all[done], 3 * (h > a) + (h == a))
         np.add.at(pts, ai_all[done], 3 * (a > h) + (h == a))
         np.add.at(gd, hi_all[done], h - a)
         np.add.at(gd, ai_all[done], a - h)
+        np.add.at(gf, hi_all[done], h)
+        np.add.at(gf, ai_all[done], a)
         when = pd.Timestamp(cut)
         pts += np.array([adjustment_at(adjustments, t, when) for t in teams])
 
@@ -138,8 +142,8 @@ def fate_by_cutoff(
             onehot_h = np.eye(n)[hi_all[rest]]
             onehot_a = np.eye(n)[ai_all[rest]]
             tot += hp @ onehot_h + ap @ onehot_a
-        # tiebreak: points, then current goal difference, then random
-        key = tot * 1000 + gd + rng.random((n_sims, n)) * 0.5
+        # tiebreak: points, then current goal difference, then current goals scored, then random
+        key = tot * 1e6 + (gd + 500) * 1e3 + gf + rng.random((n_sims, n)) * 0.5
         rank = (-key).argsort(axis=1).argsort(axis=1) + 1
         p_top = (rank <= cl_places).mean(axis=0)
         p_rel = (rank > n - relegated).mean(axis=0)

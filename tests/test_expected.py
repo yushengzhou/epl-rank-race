@@ -60,3 +60,24 @@ def test_forest_2425_matches_prototype_figure(season_matches):
     g = build_table(season_matches["2024-25"])
     got = g[(g["club"] == "Nott'm Forest") & (g["round"] == 38)]["c_xp"].item()
     assert abs(got - 49.2) <= 1
+
+
+def test_expected_points_hand_computed_match():
+    from conftest import make_matches
+
+    # odds 2.0 / 3.4 / 4.0: implied 0.5, 0.294118, 0.25 (sum 1.044118)
+    # -> P = 0.478873, 0.281690, 0.239437; home xPts = 1.718310, away xPts = 1.000000
+    m = make_matches([("01/08/2020", "A", "B", 1, 0, 0, 0, 2.0, 3.4, 4.0)])
+    assert m.loc[0, "hxp"] == pytest.approx(1.718310, abs=1e-6)
+    assert m.loc[0, "axp"] == pytest.approx(1.000000, abs=1e-6)
+
+
+def test_expected_points_carry_deductions(season_matches):
+    s = SEASONS["2023-24"]
+    g = build_table(season_matches["2023-24"], adjustments=s.adjustments)
+    eve = g[(g["club"] == "Everton") & (g["round"] == 38)].iloc[0]
+    assert eve["adj"] == -8
+    assert eve["c_xp"] == pytest.approx(eve["c_xp_pitch"] - 8)
+    # actual minus expected is the on-pitch difference, unaffected by the deduction
+    pitch_pts = g[g["club"] == "Everton"]["pts"].sum()
+    assert eve["c_pts"] - eve["c_xp"] == pytest.approx(pitch_pts - eve["c_xp_pitch"])
