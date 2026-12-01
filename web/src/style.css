@@ -106,7 +106,9 @@ button {
 }
 
 .seg button[aria-pressed="true"],
-.chip-btn[aria-pressed="true"] {
+.seg button[aria-pressed="true"]:hover,
+.chip-btn[aria-pressed="true"],
+.chip-btn[aria-pressed="true"]:hover {
   background: #e6eaf2;
   border-color: #e6eaf2;
   color: #0e1420;

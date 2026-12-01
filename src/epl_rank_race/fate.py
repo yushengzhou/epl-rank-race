@@ -93,7 +93,8 @@ def fate_by_cutoff(
 ) -> dict[pd.Timestamp, tuple[dict[str, float], dict[str, float]]]:
     """P(top ``cl_places``) and P(bottom ``relegated``) per club at each cut-off.
 
-    Returns {kickoff: ({club: p_top}, {club: p_rel})} for every distinct
+    Returns {kickoff: ({club: p_top}, {club: p_rel}, {club: top_state}, {club: rel_state})},
+    states as in ``settled``, for every distinct
     kick-off time in ``m`` (``m`` must come from ``matches.prepare``), or only
     those up to ``until`` if given.
     """
@@ -147,8 +148,52 @@ def fate_by_cutoff(
         rank = (-key).argsort(axis=1).argsort(axis=1) + 1
         p_top = (rank <= cl_places).mean(axis=0)
         p_rel = (rank > n - relegated).mean(axis=0)
+        # what is already settled by arithmetic alone (points only, strict inequalities)
+        left = np.zeros(n)
+        np.add.at(left, hi_all[rest], 1)
+        np.add.at(left, ai_all[rest], 1)
+        top_state, rel_state = settled(
+            pts, pts + 3 * left, cl_places, relegated, key=gd * 1000 + gf, finished=left == 0
+        )
         out[pd.Timestamp(cut)] = (
             dict(zip(teams, p_top.tolist(), strict=True)),
             dict(zip(teams, p_rel.tolist(), strict=True)),
+            dict(zip(teams, top_state, strict=True)),
+            dict(zip(teams, rel_state, strict=True)),
         )
     return out
+
+
+def settled(
+    lo: np.ndarray,
+    hi: np.ndarray,
+    cl_places: int,
+    relegated: int,
+    key: np.ndarray | None = None,
+    finished: np.ndarray | None = None,
+) -> tuple[list[str], list[str]]:
+    """Per club: "1" if certain, "0" if impossible, "-" if still open, by arithmetic.
+
+    ``lo``/``hi`` are each club's current and maximum possible points. A tie on
+    points counts as undecided, unless both clubs have finished their season;
+    then ``key`` (goal difference, then goals scored) decides it.
+    """
+    n = len(lo)
+    key = np.zeros(n) if key is None else key
+    finished = np.zeros(n, dtype=bool) if finished is None else finished
+
+    def above(j, i):  # j finishes above i whatever happens
+        if lo[j] > hi[i]:
+            return True
+        return bool(finished[i] and finished[j] and lo[j] == lo[i] and key[j] > key[i])
+
+    top, rel = [], []
+    for i in range(n):
+        others = [j for j in range(n) if j != i]
+        surely_above = sum(above(j, i) for j in others)
+        could_reach = sum(not above(i, j) for j in others)
+        surely_below = sum(above(i, j) for j in others)
+        could_drop = sum(not above(j, i) for j in others)
+        top.append("0" if surely_above >= cl_places else "1" if could_reach < cl_places else "-")
+        rel.append("0" if surely_below >= relegated else "1" if could_drop < relegated else "-")
+    return top, rel

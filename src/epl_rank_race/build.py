@@ -101,6 +101,9 @@ def season_payload(
                 "pdraw": [round(x, 3) for x in d["pdraw"]],
                 "p_top": [round(fate[k][0][club], 3) for k in d["kickoff"]],
                 "p_rel": [round(fate[k][1][club], 3) for k in d["kickoff"]],
+                # "1" certain / "0" impossible by points arithmetic / "-" open
+                "top_state": "".join(fate[k][2][club] for k in d["kickoff"]),
+                "rel_state": "".join(fate[k][3][club] for k in d["kickoff"]),
             }
         )
     out_clubs.sort(key=lambda c: c["pos"][-1])

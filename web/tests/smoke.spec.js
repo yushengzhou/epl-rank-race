@@ -167,3 +167,41 @@ test("curated turning points show as markers and in the card", async ({ page }) 
   await expect(page.locator('.sel[data-code="NFO"] circle.tp')).toHaveCount(1);
   await expect(page.locator("#card")).toContainText("Test marker");
 });
+
+/** WCAG contrast between an element's text colour and its background colour. */
+async function labelContrast(locator) {
+  return locator.evaluate((el) => {
+    const parse = (c) => c.match(/[\d.]+/g).slice(0, 3).map(Number);
+    const lum = (rgb) => {
+      const [r, g, b] = rgb.map((v) => v / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    const cs = getComputedStyle(el);
+    const [a, b] = [lum(parse(cs.color)), lum(parse(cs.backgroundColor))].sort((x, y) => y - x);
+    return (a + 0.05) / (b + 0.05);
+  });
+}
+
+test("active view button label stays legible, also while hovered", async ({ page }) => {
+  for (const name of ["Points", "If games ended at half-time", "Position"]) {
+    const btn = page.getByRole("button", { name, exact: true });
+    await btn.click(); // pointer stays on the button (hover state on desktop)
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    expect(await labelContrast(btn)).toBeGreaterThanOrEqual(4.5);
+  }
+});
+
+test("chances strip: heading, final values, no bare 0% from simulation", async ({ page }) => {
+  await page.goto("./#season=2024-25&clubs=NFO");
+  await expect(page.locator("#fate-head")).toContainText(
+    "NFO: chances after each match (our simulation from match odds, 10,000 runs)",
+  );
+  await expect(page.locator(".fate-end")).toHaveText(["final 0%", "final 0%"]);
+  await expect(page.locator("#card")).toContainText("Shots on target that went in");
+  // match 18: Forest relegation chance is tiny but not settled by arithmetic
+  await page.locator("#chart").focus();
+  await page.keyboard.press("Home");
+  for (let k = 0; k < 17; k++) await page.keyboard.press("ArrowRight");
+  await expect(page.locator("#tip")).toContainText("Match 18");
+  await expect(page.locator("#tip")).toContainText("relegation <1%");
+});

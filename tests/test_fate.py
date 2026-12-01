@@ -43,7 +43,8 @@ def test_final_cutoff_is_certain_and_matches_table(season_matches):
     m = season_matches["2024-25"]
     last = m["kickoff"].max()
     out = fate_by_cutoff(m, s.cl_places, s.relegated, n_sims=SIMS)
-    p_top, p_rel = out[last]
+    p_top, p_rel, top_state, rel_state = out[last]
+    assert set(top_state.values()) <= {"0", "1"} and set(rel_state.values()) <= {"0", "1"}
     assert {c for c, p in p_top.items() if p == 1.0} == {
         "Liverpool", "Arsenal", "Man City", "Chelsea", "Newcastle"
     }
@@ -55,7 +56,7 @@ def test_probabilities_sum_to_places(season_matches):
     s = SEASONS["2022-23"]
     m = season_matches["2022-23"]
     out = fate_by_cutoff(m, s.cl_places, s.relegated, n_sims=SIMS, until=m["kickoff"].iloc[30])
-    for p_top, p_rel in out.values():
+    for p_top, p_rel, *_ in out.values():
         assert sum(p_top.values()) == pytest.approx(s.cl_places)
         assert sum(p_rel.values()) == pytest.approx(s.relegated)
 
@@ -100,3 +101,33 @@ def test_deduction_enters_fate_band_only_from_its_date(season_matches):
         assert with_adj[k] == without[k], f"deduction visible at {k}"
     first = after[0]
     assert with_adj[first][1]["Everton"] > without[first][1]["Everton"]
+
+
+def test_settled_states_agree_with_simulation(season_matches):
+    """Whatever arithmetic says is certain or impossible, the simulation must say too."""
+    s = SEASONS["2023-24"]
+    m = season_matches["2023-24"]
+    out = fate_by_cutoff(m, s.cl_places, s.relegated, s.adjustments, n_sims=SIMS)
+    seen = set()
+    for p_top, p_rel, top_state, rel_state in out.values():
+        for probs, states in [(p_top, top_state), (p_rel, rel_state)]:
+            for club, st in states.items():
+                seen.add(st)
+                if st == "0":
+                    assert probs[club] == 0.0
+                if st == "1":
+                    assert probs[club] == 1.0
+    assert seen == {"0", "1", "-"}
+
+
+def test_settled_small_cases():
+    from epl_rank_race.fate import settled
+
+    lo = np.array([30, 20, 10, 0])
+    hi = np.array([33, 23, 13, 3])
+    top, rel = settled(lo, hi, cl_places=1, relegated=1)
+    assert top == ["1", "0", "0", "0"]
+    assert rel == ["0", "0", "0", "1"]
+    lo, hi = np.array([30, 29]), np.array([33, 32])
+    top, rel = settled(lo, hi, cl_places=1, relegated=1)
+    assert top == ["-", "-"] and rel == ["-", "-"]

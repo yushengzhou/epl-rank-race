@@ -46,7 +46,15 @@ const fmtDate = (iso) =>
     year: "numeric",
     timeZone: "UTC",
   });
-const pct = (p) => (p >= 0.995 && p < 1 ? ">99%" : p > 0 && p < 0.005 ? "<1%" : `${Math.round(p * 100)}%`);
+/** Percentage; exact 0% / 100% only when settled by arithmetic (state "0" / "1"), else <1% / >99%. */
+/** Percentage; exact 0% / 100% only when settled by arithmetic (state "0" / "1"), else <1% / >99%. */
+const pct = (p, st = "-") => {
+  if (st === "0") return "0%";
+  if (st === "1") return "100%";
+  if (p < 0.005) return "<1%";
+  if (p > 0.995) return ">99%";
+  return `${Math.round(p * 100)}%`;
+};
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -614,12 +622,12 @@ function renderFate() {
 
   const c = state.focus ? club(state.focus) : null;
   head.innerHTML = c
-    ? `<b>${c.code}: chances after each match</b> <span>our simulation from match odds, 10,000 runs</span>`
+    ? `<b>${c.code}: chances after each match</b> <span>(our simulation from match odds, 10,000 runs)</span>`
     : "<b>Chances strip</b> <span>pick a club to see how its chances of a Champions League place and of relegation moved</span>";
 
   const lanes = [
-    { key: "p_top", label: `CHAMPIONS LEAGUE PLACE (TOP ${d.cl_places})`, fill: "#4F8BE8", stroke: "#8DB8FF", text: "#A9C8FF" },
-    { key: "p_rel", label: "RELEGATION", fill: "#E0485D", stroke: "#FF8595", text: "#FF9EAB" },
+    { key: "p_top", state: "top_state", label: `CHAMPIONS LEAGUE PLACE (TOP ${d.cl_places})`, fill: "#4F8BE8", stroke: "#8DB8FF", text: "#A9C8FF" },
+    { key: "p_rel", state: "rel_state", label: "RELEGATION", fill: "#E0485D", stroke: "#FF8595", text: "#FF9EAB" },
   ];
   const xs = (i) => x(Math.min(i + 1, n));
   const ext = (arr) => arr.concat([arr.at(-1)]);
@@ -688,7 +696,7 @@ function renderFate() {
         .attr("y", fy(vals.at(-1)))
         .attr("dy", "0.35em")
         .attr("fill", ln.text)
-        .text(pct(vals.at(-1)));
+        .text(`final ${pct(vals.at(-1), c[ln.state].at(-1))}`);
       // early matches: shaded as rough
       lg.append("rect")
         .attr("x", x(1))
@@ -802,7 +810,7 @@ function tipHtml(code, i) {
       · ${won} pt${won === 1 ? "" : "s"}</div>
     <div>${ht ? "Half-time table" : "After it"}: <b>${ordinal(pos)}</b> after ${games}, ${pts} pts</div>
     ${ht ? "" : `<div class="t-sub">Market-expected points from this match: ${xp.toFixed(1)}</div>`}
-    <div class="t-sub">Our simulation: top ${state.data.cl_places} ${pct(c.p_top[i])} · relegation ${pct(c.p_rel[i])}${
+    <div class="t-sub">Our simulation: top ${state.data.cl_places} ${pct(c.p_top[i], c.top_state[i])} · relegation ${pct(c.p_rel[i], c.rel_state[i])}${
       i < EARLY ? " (early, rough)" : ""
     }</div>
     ${tp ? `<div style="margin-top:4px">${esc(tp.note)}</div>` : ""}`;
@@ -916,7 +924,7 @@ function renderCard() {
       <div class="stat"><dt>Vs market expectation</dt><dd class="big ${vs > 0 ? "pos-good" : vs < 0 ? "pos-bad" : ""}">${signed(vs)}</dd></div>
       <div class="stat"><dt>Goal difference</dt><dd>${signed(c.gd[n])}</dd></div>
       <div class="stat"><dt>Best / worst position</dt><dd>${best} / ${worst}</dd></div>
-      <div class="stat"><dt>Shots on target scored</dt><dd>${sot ? Math.round((100 * goals) / sot) : 0}%</dd></div>
+      <div class="stat"><dt>Shots on target that went in</dt><dd>${sot ? Math.round((100 * goals) / sot) : 0}%</dd></div>
     </dl>
     <div class="form-title">FORM, OLDEST → NEWEST</div>
     <div class="form" role="img" aria-label="Results from first to last match: ${res.join(" ")}">
