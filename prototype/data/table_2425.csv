@@ -1,0 +1,761 @@
+date,team,opp,venue,gf,ga,pts,round,c_pts,c_gf,c_ga,c_gd,rank
+2024-08-17,Brighton,Everton,A,3,0,3,1,3,3,0,3,1
+2024-08-17,Arsenal,Wolves,H,2,0,3,1,3,2,0,2,2
+2024-08-17,Liverpool,Ipswich,A,2,0,3,1,3,2,0,2,3
+2024-08-18,Man City,Chelsea,A,2,0,3,1,3,2,0,2,4
+2024-08-17,Aston Villa,West Ham,A,2,1,3,1,3,2,1,1,5
+2024-08-18,Brentford,Crystal Palace,H,2,1,3,1,3,2,1,1,6
+2024-08-16,Man United,Fulham,H,1,0,3,1,3,1,0,1,7
+2024-08-17,Newcastle,Southampton,H,1,0,3,1,3,1,0,1,8
+2024-08-17,Bournemouth,Nott'm Forest,A,1,1,1,1,1,1,1,0,9
+2024-08-19,Leicester,Tottenham,H,1,1,1,1,1,1,1,0,10
+2024-08-17,Nott'm Forest,Bournemouth,H,1,1,1,1,1,1,1,0,11
+2024-08-19,Tottenham,Leicester,A,1,1,1,1,1,1,1,0,12
+2024-08-18,Crystal Palace,Brentford,A,1,2,0,1,0,1,2,-1,13
+2024-08-17,West Ham,Aston Villa,H,1,2,0,1,0,1,2,-1,14
+2024-08-16,Fulham,Man United,A,0,1,0,1,0,0,1,-1,15
+2024-08-17,Southampton,Newcastle,A,0,1,0,1,0,0,1,-1,16
+2024-08-18,Chelsea,Man City,H,0,2,0,1,0,0,2,-2,17
+2024-08-17,Ipswich,Liverpool,H,0,2,0,1,0,0,2,-2,18
+2024-08-17,Wolves,Arsenal,A,0,2,0,1,0,0,2,-2,19
+2024-08-17,Everton,Brighton,H,0,3,0,1,0,0,3,-3,20
+2024-08-24,Man City,Ipswich,H,4,1,3,2,6,6,1,5,1
+2024-08-24,Brighton,Man United,H,2,1,3,2,6,5,1,4,2
+2024-08-24,Arsenal,Aston Villa,A,2,0,3,2,6,4,0,4,3
+2024-08-25,Liverpool,Brentford,H,2,0,3,2,6,4,0,4,4
+2024-08-24,Tottenham,Everton,H,4,0,3,2,4,5,1,4,5
+2024-08-25,Newcastle,Bournemouth,A,1,1,1,2,4,2,1,1,6
+2024-08-24,Nott'm Forest,Southampton,A,1,0,3,2,4,2,1,1,7
+2024-08-25,Chelsea,Wolves,A,6,2,3,2,3,6,4,2,8
+2024-08-24,West Ham,Crystal Palace,A,2,0,3,2,3,3,2,1,9
+2024-08-24,Fulham,Leicester,H,2,1,3,2,3,2,2,0,10
+2024-08-24,Man United,Brighton,A,1,2,0,2,3,2,2,0,11
+2024-08-24,Aston Villa,Arsenal,H,0,2,0,2,3,2,3,-1,12
+2024-08-25,Brentford,Liverpool,A,0,2,0,2,3,2,3,-1,13
+2024-08-25,Bournemouth,Newcastle,H,1,1,1,2,2,2,2,0,14
+2024-08-24,Leicester,Fulham,A,1,2,0,2,1,2,3,-1,15
+2024-08-24,Southampton,Nott'm Forest,H,0,1,0,2,0,0,2,-2,16
+2024-08-24,Crystal Palace,West Ham,H,0,2,0,2,0,1,4,-3,17
+2024-08-24,Ipswich,Man City,A,1,4,0,2,0,1,6,-5,18
+2024-08-25,Wolves,Chelsea,H,2,6,0,2,0,2,8,-6,19
+2024-08-24,Everton,Tottenham,A,0,4,0,2,0,0,7,-7,20
+2024-08-31,Man City,West Ham,A,3,1,3,3,9,9,2,7,1
+2024-09-01,Liverpool,Man United,A,3,0,3,3,9,7,0,7,2
+2024-08-31,Brighton,Arsenal,A,1,1,1,3,7,6,2,4,3
+2024-08-31,Arsenal,Brighton,H,1,1,1,3,7,5,1,4,4
+2024-09-01,Newcastle,Tottenham,H,2,1,3,3,7,4,2,2,5
+2024-08-31,Brentford,Southampton,H,3,1,3,3,6,5,4,1,6
+2024-08-31,Aston Villa,Leicester,A,2,1,3,3,6,4,4,0,7
+2024-08-31,Bournemouth,Everton,A,3,2,3,3,5,5,4,1,8
+2024-08-31,Nott'm Forest,Wolves,H,1,1,1,3,5,3,2,1,9
+2024-09-01,Tottenham,Newcastle,A,1,2,0,3,4,6,3,3,10
+2024-09-01,Chelsea,Crystal Palace,H,1,1,1,3,4,7,5,2,11
+2024-08-31,Fulham,Ipswich,A,1,1,1,3,4,3,3,0,12
+2024-08-31,West Ham,Man City,H,1,3,0,3,3,4,5,-1,13
+2024-09-01,Man United,Liverpool,H,0,3,0,3,3,2,5,-3,14
+2024-08-31,Leicester,Aston Villa,H,1,2,0,3,1,3,5,-2,15
+2024-09-01,Crystal Palace,Chelsea,A,1,1,1,3,1,2,5,-3,16
+2024-08-31,Ipswich,Fulham,H,1,1,1,3,1,2,7,-5,17
+2024-08-31,Wolves,Nott'm Forest,A,1,1,1,3,1,3,9,-6,18
+2024-08-31,Southampton,Brentford,A,1,3,0,3,0,1,5,-4,19
+2024-08-31,Everton,Bournemouth,H,2,3,0,3,0,2,10,-8,20
+2024-09-14,Man City,Brentford,H,2,1,3,4,12,11,3,8,1
+2024-09-15,Arsenal,Tottenham,A,1,0,3,4,10,6,1,5,2
+2024-09-15,Newcastle,Wolves,A,2,1,3,4,10,6,3,3,3
+2024-09-14,Liverpool,Nott'm Forest,H,0,1,0,4,9,7,1,6,4
+2024-09-14,Aston Villa,Everton,H,3,2,3,4,9,7,6,1,5
+2024-09-14,Brighton,Ipswich,H,0,0,1,4,8,6,2,4,6
+2024-09-14,Nott'm Forest,Liverpool,A,1,0,3,4,8,4,2,2,7
+2024-09-14,Chelsea,Bournemouth,A,1,0,3,4,7,8,5,3,8
+2024-09-14,Brentford,Man City,A,1,2,0,4,6,6,6,0,9
+2024-09-14,Man United,Southampton,A,3,0,3,4,6,5,5,0,10
+2024-09-14,Bournemouth,Chelsea,H,0,1,0,4,5,5,5,0,11
+2024-09-14,Fulham,West Ham,H,1,1,1,4,5,4,4,0,12
+2024-09-15,Tottenham,Arsenal,H,0,1,0,4,4,6,4,2,13
+2024-09-14,West Ham,Fulham,A,1,1,1,4,4,5,6,-1,14
+2024-09-14,Leicester,Crystal Palace,A,2,2,1,4,2,5,7,-2,15
+2024-09-14,Crystal Palace,Leicester,H,2,2,1,4,2,4,7,-3,16
+2024-09-14,Ipswich,Brighton,A,0,0,1,4,2,2,7,-5,17
+2024-09-15,Wolves,Newcastle,H,1,2,0,4,1,4,11,-7,18
+2024-09-14,Southampton,Man United,H,0,3,0,4,0,1,8,-7,19
+2024-09-14,Everton,Aston Villa,A,2,3,0,4,0,4,13,-9,20
+2024-09-22,Man City,Arsenal,H,2,2,1,5,13,13,5,8,1
+2024-09-21,Liverpool,Bournemouth,H,3,0,3,5,12,10,1,9,2
+2024-09-21,Aston Villa,Wolves,H,3,1,3,5,12,10,7,3,3
+2024-09-22,Arsenal,Man City,A,2,2,1,5,11,8,3,5,4
+2024-09-21,Chelsea,West Ham,A,3,0,3,5,10,11,5,6,5
+2024-09-21,Newcastle,Fulham,A,1,3,0,5,10,7,6,1,6
+2024-09-22,Brighton,Nott'm Forest,H,2,2,1,5,9,8,4,4,7
+2024-09-22,Nott'm Forest,Brighton,A,2,2,1,5,9,6,4,2,8
+2024-09-21,Fulham,Newcastle,H,3,1,3,5,8,7,5,2,9
+2024-09-21,Tottenham,Brentford,H,3,1,3,5,7,9,5,4,10
+2024-09-21,Man United,Crystal Palace,A,0,0,1,5,7,5,5,0,11
+2024-09-21,Brentford,Tottenham,A,1,3,0,5,6,7,9,-2,12
+2024-09-21,Bournemouth,Liverpool,A,0,3,0,5,5,5,8,-3,13
+2024-09-21,West Ham,Chelsea,H,0,3,0,5,4,5,9,-4,14
+2024-09-21,Leicester,Everton,H,1,1,1,5,3,6,8,-2,15
+2024-09-21,Crystal Palace,Man United,H,0,0,1,5,3,4,7,-3,16
+2024-09-21,Ipswich,Southampton,A,1,1,1,5,3,3,8,-5,17
+2024-09-21,Southampton,Ipswich,H,1,1,1,5,1,2,9,-7,18
+2024-09-21,Everton,Leicester,A,1,1,1,5,1,5,14,-9,19
+2024-09-21,Wolves,Aston Villa,A,1,3,0,5,1,5,14,-9,20
+2024-09-28,Liverpool,Wolves,A,2,1,3,6,15,12,2,10,1
+2024-09-28,Man City,Newcastle,A,1,1,1,6,14,14,6,8,2
+2024-09-28,Arsenal,Leicester,H,4,2,3,6,14,12,5,7,3
+2024-09-28,Chelsea,Brighton,H,4,2,3,6,13,15,7,8,4
+2024-09-29,Aston Villa,Ipswich,A,2,2,1,6,13,12,9,3,5
+2024-09-28,Fulham,Nott'm Forest,A,1,0,3,6,11,8,5,3,6
+2024-09-28,Newcastle,Man City,H,1,1,1,6,11,8,7,1,7
+2024-09-29,Tottenham,Man United,A,3,0,3,6,10,12,5,7,8
+2024-09-28,Brighton,Chelsea,A,2,4,0,6,9,10,8,2,9
+2024-09-28,Nott'm Forest,Fulham,H,0,1,0,6,9,6,5,1,10
+2024-09-30,Bournemouth,Southampton,H,3,1,3,6,8,8,9,-1,11
+2024-09-28,Brentford,West Ham,H,1,1,1,6,7,8,10,-2,12
+2024-09-29,Man United,Tottenham,H,0,3,0,6,7,5,8,-3,13
+2024-09-28,West Ham,Brentford,A,1,1,1,6,5,6,10,-4,14
+2024-09-29,Ipswich,Aston Villa,H,2,2,1,6,4,5,10,-5,15
+2024-09-28,Everton,Crystal Palace,H,2,1,3,6,4,7,15,-8,16
+2024-09-28,Leicester,Arsenal,A,2,4,0,6,3,8,12,-4,17
+2024-09-28,Crystal Palace,Everton,A,1,2,0,6,3,5,9,-4,18
+2024-09-30,Southampton,Bournemouth,A,1,3,0,6,1,3,12,-9,19
+2024-09-28,Wolves,Liverpool,H,1,2,0,6,1,6,16,-10,20
+2024-10-05,Liverpool,Crystal Palace,A,1,0,3,7,18,13,2,11,1
+2024-10-05,Man City,Fulham,H,3,2,3,7,17,17,8,9,2
+2024-10-05,Arsenal,Southampton,H,3,1,3,7,17,15,6,9,3
+2024-10-06,Chelsea,Nott'm Forest,H,1,1,1,7,14,16,8,8,4
+2024-10-06,Aston Villa,Man United,H,0,0,1,7,14,12,9,3,5
+2024-10-06,Brighton,Tottenham,H,3,2,3,7,12,13,10,3,6
+2024-10-05,Newcastle,Everton,A,0,0,1,7,12,8,7,1,7
+2024-10-05,Fulham,Man City,A,2,3,0,7,11,10,8,2,8
+2024-10-06,Tottenham,Brighton,A,2,3,0,7,10,14,8,6,9
+2024-10-06,Nott'm Forest,Chelsea,A,1,1,1,7,10,7,6,1,10
+2024-10-05,Brentford,Wolves,H,5,3,3,7,10,13,13,0,11
+2024-10-05,West Ham,Ipswich,H,4,1,3,7,8,10,11,-1,12
+2024-10-05,Bournemouth,Leicester,A,0,1,0,7,8,8,10,-2,13
+2024-10-06,Man United,Aston Villa,A,0,0,1,7,8,5,8,-3,14
+2024-10-05,Leicester,Bournemouth,H,1,0,3,7,6,9,12,-3,15
+2024-10-05,Everton,Newcastle,H,0,0,1,7,5,7,15,-8,16
+2024-10-05,Ipswich,West Ham,A,1,4,0,7,4,6,14,-8,17
+2024-10-05,Crystal Palace,Liverpool,H,0,1,0,7,3,5,10,-5,18
+2024-10-05,Southampton,Arsenal,A,1,3,0,7,1,4,15,-11,19
+2024-10-05,Wolves,Brentford,A,3,5,0,7,1,9,21,-12,20
+2024-10-20,Liverpool,Chelsea,H,2,1,3,8,21,15,3,12,1
+2024-10-20,Man City,Wolves,A,2,1,3,8,20,19,9,10,2
+2024-10-19,Arsenal,Bournemouth,A,0,2,0,8,17,15,8,7,3
+2024-10-19,Aston Villa,Fulham,A,3,1,3,8,17,15,10,5,4
+2024-10-19,Brighton,Newcastle,A,1,0,3,8,15,14,10,4,5
+2024-10-20,Chelsea,Liverpool,A,1,2,0,8,14,17,10,7,6
+2024-10-19,Tottenham,West Ham,H,4,1,3,8,13,18,9,9,7
+2024-10-21,Nott'm Forest,Crystal Palace,H,1,0,3,8,13,8,6,2,8
+2024-10-19,Newcastle,Brighton,H,0,1,0,8,12,8,8,0,9
+2024-10-19,Fulham,Aston Villa,H,1,3,0,8,11,11,11,0,10
+2024-10-19,Bournemouth,Arsenal,H,2,0,3,8,11,10,10,0,11
+2024-10-19,Man United,Brentford,H,2,1,3,8,11,7,9,-2,12
+2024-10-19,Brentford,Man United,A,1,2,0,8,10,14,15,-1,13
+2024-10-19,Leicester,Southampton,A,3,2,3,8,9,12,14,-2,14
+2024-10-19,West Ham,Tottenham,A,1,4,0,8,8,11,15,-4,15
+2024-10-19,Everton,Ipswich,A,2,0,3,8,8,9,15,-6,16
+2024-10-19,Ipswich,Everton,H,0,2,0,8,4,6,16,-10,17
+2024-10-21,Crystal Palace,Nott'm Forest,A,0,1,0,8,3,5,11,-6,18
+2024-10-19,Southampton,Leicester,H,2,3,0,8,1,6,18,-12,19
+2024-10-20,Wolves,Man City,H,1,2,0,8,1,10,23,-13,20
+2024-10-26,Man City,Southampton,H,1,0,3,9,23,20,9,11,1
+2024-10-27,Liverpool,Arsenal,A,2,2,1,9,22,17,5,12,2
+2024-10-27,Arsenal,Liverpool,H,2,2,1,9,18,17,10,7,3
+2024-10-26,Aston Villa,Bournemouth,H,1,1,1,9,18,16,11,5,4
+2024-10-27,Chelsea,Newcastle,H,2,1,3,9,17,19,11,8,5
+2024-10-26,Brighton,Wolves,H,2,2,1,9,16,16,12,4,6
+2024-10-25,Nott'm Forest,Leicester,A,3,1,3,9,16,11,7,4,7
+2024-10-27,Tottenham,Crystal Palace,A,0,1,0,9,13,18,10,8,8
+2024-10-26,Brentford,Ipswich,H,4,3,3,9,13,18,18,0,9
+2024-10-26,Fulham,Everton,A,1,1,1,9,12,12,12,0,10
+2024-10-26,Bournemouth,Aston Villa,A,1,1,1,9,12,11,11,0,11
+2024-10-27,Newcastle,Chelsea,A,1,2,0,9,12,9,10,-1,12
+2024-10-27,West Ham,Man United,H,2,1,3,9,11,13,16,-3,13
+2024-10-27,Man United,West Ham,A,1,2,0,9,11,8,11,-3,14
+2024-10-25,Leicester,Nott'm Forest,H,1,3,0,9,9,13,17,-4,15
+2024-10-26,Everton,Fulham,H,1,1,1,9,9,10,16,-6,16
+2024-10-27,Crystal Palace,Tottenham,H,1,0,3,9,6,6,11,-5,17
+2024-10-26,Ipswich,Brentford,A,3,4,0,9,4,9,20,-11,18
+2024-10-26,Wolves,Brighton,A,2,2,1,9,2,12,25,-13,19
+2024-10-26,Southampton,Man City,A,0,1,0,9,1,6,19,-13,20
+2024-11-02,Liverpool,Brighton,H,2,1,3,10,25,19,6,13,1
+2024-11-02,Man City,Bournemouth,A,1,2,0,10,23,21,11,10,2
+2024-11-02,Nott'm Forest,West Ham,H,3,0,3,10,19,14,7,7,3
+2024-11-03,Chelsea,Man United,A,1,1,1,10,18,20,12,8,4
+2024-11-02,Arsenal,Newcastle,A,0,1,0,10,18,17,11,6,5
+2024-11-03,Aston Villa,Tottenham,A,1,4,0,10,18,17,15,2,6
+2024-11-03,Tottenham,Aston Villa,H,4,1,3,10,16,22,11,11,7
+2024-11-02,Brighton,Liverpool,A,1,2,0,10,16,17,14,3,8
+2024-11-04,Fulham,Brentford,H,2,1,3,10,15,14,13,1,9
+2024-11-02,Bournemouth,Man City,H,2,1,3,10,15,13,12,1,10
+2024-11-02,Newcastle,Arsenal,H,1,0,3,10,15,10,10,0,11
+2024-11-04,Brentford,Fulham,A,1,2,0,10,13,19,20,-1,12
+2024-11-03,Man United,Chelsea,H,1,1,1,10,12,9,12,-3,13
+2024-11-02,West Ham,Nott'm Forest,A,0,3,0,10,11,13,19,-6,14
+2024-11-02,Leicester,Ipswich,A,1,1,1,10,10,14,18,-4,15
+2024-11-02,Everton,Southampton,A,0,1,0,10,9,10,17,-7,16
+2024-11-02,Crystal Palace,Wolves,A,2,2,1,10,7,8,13,-5,17
+2024-11-02,Ipswich,Leicester,H,1,1,1,10,5,10,21,-11,18
+2024-11-02,Southampton,Everton,H,1,0,3,10,4,7,19,-12,19
+2024-11-02,Wolves,Crystal Palace,H,2,2,1,10,3,14,27,-13,20
+2024-11-09,Liverpool,Aston Villa,H,2,0,3,11,28,21,6,15,1
+2024-11-09,Man City,Brighton,A,1,2,0,11,23,22,13,9,2
+2024-11-10,Chelsea,Arsenal,H,1,1,1,11,19,21,13,8,3
+2024-11-10,Arsenal,Chelsea,A,1,1,1,11,19,18,12,6,4
+2024-11-10,Nott'm Forest,Newcastle,H,1,3,0,11,19,15,10,5,5
+2024-11-09,Brighton,Man City,H,2,1,3,11,19,19,15,4,6
+2024-11-09,Fulham,Crystal Palace,A,2,0,3,11,18,16,13,3,7
+2024-11-10,Newcastle,Nott'm Forest,A,3,1,3,11,18,13,11,2,8
+2024-11-09,Aston Villa,Liverpool,A,0,2,0,11,18,17,17,0,9
+2024-11-10,Tottenham,Ipswich,H,1,2,0,11,16,23,13,10,10
+2024-11-09,Brentford,Bournemouth,H,3,2,3,11,16,22,22,0,11
+2024-11-09,Bournemouth,Brentford,A,2,3,0,11,15,15,15,0,12
+2024-11-10,Man United,Leicester,H,3,0,3,11,15,12,12,0,13
+2024-11-09,West Ham,Everton,H,0,0,1,11,12,13,19,-6,14
+2024-11-10,Leicester,Man United,A,0,3,0,11,10,14,21,-7,15
+2024-11-09,Everton,West Ham,A,0,0,1,11,10,10,17,-7,16
+2024-11-10,Ipswich,Tottenham,A,2,1,3,11,8,12,22,-10,17
+2024-11-09,Crystal Palace,Fulham,H,0,2,0,11,7,8,15,-7,18
+2024-11-09,Wolves,Southampton,H,2,0,3,11,6,16,27,-11,19
+2024-11-09,Southampton,Wolves,A,0,2,0,11,4,7,21,-14,20
+2024-11-24,Liverpool,Southampton,A,3,2,3,12,31,24,8,16,1
+2024-11-23,Man City,Tottenham,H,0,4,0,12,23,22,17,5,2
+2024-11-23,Chelsea,Leicester,A,2,1,3,12,22,23,14,9,3
+2024-11-23,Arsenal,Nott'm Forest,H,3,0,3,12,22,21,12,9,4
+2024-11-23,Brighton,Bournemouth,A,2,1,3,12,22,21,16,5,5
+2024-11-23,Tottenham,Man City,A,4,0,3,12,19,27,13,14,6
+2024-11-23,Nott'm Forest,Arsenal,A,0,3,0,12,19,15,13,2,7
+2024-11-23,Aston Villa,Crystal Palace,H,2,2,1,12,19,19,19,0,8
+2024-11-23,Fulham,Wolves,H,1,4,0,12,18,17,17,0,9
+2024-11-25,Newcastle,West Ham,H,0,2,0,12,18,13,13,0,10
+2024-11-23,Brentford,Everton,A,0,0,1,12,17,22,22,0,11
+2024-11-24,Man United,Ipswich,A,1,1,1,12,16,13,13,0,12
+2024-11-23,Bournemouth,Brighton,H,1,2,0,12,15,16,17,-1,13
+2024-11-25,West Ham,Newcastle,A,2,0,3,12,15,15,19,-4,14
+2024-11-23,Everton,Brentford,H,0,0,1,12,11,10,17,-7,15
+2024-11-23,Leicester,Chelsea,H,1,2,0,12,10,15,23,-8,16
+2024-11-23,Wolves,Fulham,A,4,1,3,12,9,20,28,-8,17
+2024-11-24,Ipswich,Man United,H,1,1,1,12,9,13,23,-10,18
+2024-11-23,Crystal Palace,Aston Villa,A,2,2,1,12,8,10,17,-7,19
+2024-11-24,Southampton,Liverpool,H,2,3,0,12,4,9,24,-15,20
+2024-12-01,Liverpool,Man City,H,2,0,3,13,34,26,8,18,1
+2024-11-30,Arsenal,West Ham,A,5,2,3,13,25,26,14,12,2
+2024-12-01,Chelsea,Aston Villa,H,3,0,3,13,25,26,14,12,3
+2024-11-29,Brighton,Southampton,H,1,1,1,13,23,22,17,5,4
+2024-12-01,Man City,Liverpool,A,0,2,0,13,23,22,19,3,5
+2024-11-30,Nott'm Forest,Ipswich,H,1,0,3,13,22,16,13,3,6
+2024-12-01,Tottenham,Fulham,H,1,1,1,13,20,28,14,14,7
+2024-11-30,Brentford,Leicester,H,4,1,3,13,20,26,23,3,8
+2024-12-01,Man United,Everton,H,4,0,3,13,19,17,13,4,9
+2024-12-01,Fulham,Tottenham,A,1,1,1,13,19,18,18,0,10
+2024-11-30,Newcastle,Crystal Palace,A,1,1,1,13,19,14,14,0,11
+2024-12-01,Aston Villa,Chelsea,A,0,3,0,13,19,19,22,-3,12
+2024-11-30,Bournemouth,Wolves,A,4,2,3,13,18,20,19,1,13
+2024-11-30,West Ham,Arsenal,H,2,5,0,13,15,17,24,-7,14
+2024-12-01,Everton,Man United,A,0,4,0,13,11,10,21,-11,15
+2024-11-30,Leicester,Brentford,A,1,4,0,13,10,16,27,-11,16
+2024-11-30,Crystal Palace,Newcastle,H,1,1,1,13,9,11,18,-7,17
+2024-11-30,Wolves,Bournemouth,H,2,4,0,13,9,22,32,-10,18
+2024-11-30,Ipswich,Nott'm Forest,A,0,1,0,13,9,13,24,-11,19
+2024-11-29,Southampton,Brighton,A,1,1,1,13,5,10,25,-15,20
+2024-12-04,Liverpool,Newcastle,A,3,3,1,14,35,29,11,18,1
+2024-12-04,Chelsea,Southampton,A,5,1,3,14,28,31,15,16,2
+2024-12-04,Arsenal,Man United,H,2,0,3,14,28,28,14,14,3
+2024-12-04,Man City,Nott'm Forest,H,3,0,3,14,26,25,19,6,4
+2024-12-05,Brighton,Fulham,A,1,3,0,14,23,23,20,3,5
+2024-12-05,Fulham,Brighton,H,3,1,3,14,22,21,19,2,6
+2024-12-04,Nott'm Forest,Man City,A,0,3,0,14,22,16,16,0,7
+2024-12-04,Aston Villa,Brentford,H,3,1,3,14,22,22,23,-1,8
+2024-12-05,Bournemouth,Tottenham,H,1,0,3,14,21,21,19,2,9
+2024-12-05,Tottenham,Bournemouth,A,0,1,0,14,20,28,15,13,10
+2024-12-04,Brentford,Aston Villa,A,1,3,0,14,20,27,26,1,11
+2024-12-04,Newcastle,Liverpool,H,3,3,1,14,20,17,17,0,12
+2024-12-04,Man United,Arsenal,A,0,2,0,14,19,17,15,2,13
+2024-12-03,West Ham,Leicester,A,1,3,0,14,15,18,27,-9,14
+2024-12-04,Everton,Wolves,H,4,0,3,14,14,14,21,-7,15
+2024-12-03,Leicester,West Ham,H,3,1,3,14,13,19,28,-9,16
+2024-12-03,Crystal Palace,Ipswich,A,1,0,3,14,12,12,18,-6,17
+2024-12-03,Ipswich,Crystal Palace,H,0,1,0,14,9,13,25,-12,18
+2024-12-04,Wolves,Everton,A,0,4,0,14,9,22,36,-14,19
+2024-12-04,Southampton,Chelsea,H,1,5,0,14,5,11,30,-19,20
+2024-12-14,Liverpool,Fulham,H,2,2,1,15,36,31,13,18,1
+2024-12-08,Chelsea,Tottenham,A,4,3,3,15,31,35,18,17,2
+2024-12-08,Arsenal,Fulham,A,1,1,1,15,29,29,15,14,3
+2024-12-07,Man City,Crystal Palace,A,2,2,1,15,27,27,21,6,4
+2024-12-07,Nott'm Forest,Man United,A,3,2,3,15,25,19,18,1,5
+2024-12-07,Aston Villa,Southampton,H,1,0,3,15,25,23,23,0,6
+2024-12-08,Brighton,Leicester,A,2,2,1,15,24,25,22,3,7
+2024-12-08,Bournemouth,Ipswich,A,2,1,3,15,24,23,20,3,8
+2024-12-07,Brentford,Newcastle,H,4,2,3,15,23,31,28,3,9
+2024-12-08,Fulham,Arsenal,H,1,1,1,15,23,22,20,2,10
+2024-12-08,Tottenham,Chelsea,H,3,4,0,15,20,31,19,12,11
+2024-12-07,Newcastle,Brentford,A,2,4,0,15,20,19,21,-2,12
+2024-12-07,Man United,Nott'm Forest,H,2,3,0,15,19,19,18,1,13
+2024-12-09,West Ham,Wolves,H,2,1,3,15,18,20,28,-8,14
+2024-12-14,Everton,Arsenal,A,0,0,1,15,15,14,21,-7,15
+2024-12-08,Leicester,Brighton,H,2,2,1,15,14,21,30,-9,16
+2024-12-07,Crystal Palace,Man City,H,2,2,1,15,13,14,20,-6,17
+2024-12-08,Ipswich,Bournemouth,H,1,2,0,15,9,14,27,-13,18
+2024-12-09,Wolves,West Ham,A,1,2,0,15,9,23,38,-15,19
+2024-12-07,Southampton,Aston Villa,A,0,1,0,15,5,11,31,-20,20
+2024-12-22,Liverpool,Tottenham,A,6,3,3,16,39,37,16,21,1
+2024-12-15,Chelsea,Brentford,H,2,1,3,16,34,37,19,18,2
+2024-12-14,Arsenal,Everton,H,0,0,1,16,30,29,15,14,3
+2024-12-14,Nott'm Forest,Aston Villa,H,2,1,3,16,28,21,19,2,4
+2024-12-15,Man City,Man United,H,1,2,0,16,27,28,23,5,5
+2024-12-16,Bournemouth,West Ham,H,1,1,1,16,25,24,21,3,6
+2024-12-14,Aston Villa,Nott'm Forest,A,1,2,0,16,25,24,25,-1,7
+2024-12-14,Fulham,Liverpool,A,2,2,1,16,24,24,22,2,8
+2024-12-15,Brighton,Crystal Palace,H,1,3,0,16,24,26,25,1,9
+2024-12-15,Tottenham,Southampton,A,5,0,3,16,23,36,19,17,10
+2024-12-15,Brentford,Chelsea,A,1,2,0,16,23,32,30,2,11
+2024-12-14,Newcastle,Leicester,H,4,0,3,16,23,23,21,2,12
+2024-12-15,Man United,Man City,A,2,1,3,16,22,21,19,2,13
+2024-12-16,West Ham,Bournemouth,A,1,1,1,16,19,21,29,-8,14
+2024-12-15,Crystal Palace,Brighton,A,3,1,3,16,16,17,21,-4,15
+2024-12-22,Everton,Chelsea,H,0,0,1,16,16,14,21,-7,16
+2024-12-14,Leicester,Newcastle,A,0,4,0,16,14,21,34,-13,17
+2024-12-14,Ipswich,Wolves,A,2,1,3,16,12,16,28,-12,18
+2024-12-14,Wolves,Ipswich,H,1,2,0,16,9,24,40,-16,19
+2024-12-15,Southampton,Tottenham,H,0,5,0,16,5,11,36,-25,20
+2024-12-26,Liverpool,Leicester,H,3,1,3,17,42,40,17,23,1
+2024-12-22,Chelsea,Everton,A,0,0,1,17,35,37,19,18,2
+2024-12-21,Arsenal,Crystal Palace,A,5,1,3,17,33,34,16,18,3
+2024-12-21,Nott'm Forest,Brentford,A,2,0,3,17,31,23,19,4,4
+2024-12-22,Bournemouth,Man United,A,3,0,3,17,28,27,21,6,5
+2024-12-21,Aston Villa,Man City,H,2,1,3,17,28,26,26,0,6
+2024-12-21,Man City,Aston Villa,A,1,2,0,17,27,29,25,4,7
+2024-12-21,Newcastle,Ipswich,A,4,0,3,17,26,27,21,6,8
+2024-12-22,Fulham,Southampton,H,0,0,1,17,25,24,22,2,9
+2024-12-21,Brighton,West Ham,A,1,1,1,17,25,27,26,1,10
+2024-12-22,Tottenham,Liverpool,H,3,6,0,17,23,39,25,14,11
+2024-12-21,Brentford,Nott'm Forest,H,0,2,0,17,23,32,32,0,12
+2024-12-22,Man United,Bournemouth,H,0,3,0,17,22,21,22,-1,13
+2024-12-21,West Ham,Brighton,H,1,1,1,17,20,22,30,-8,14
+2024-12-26,Everton,Man City,A,1,1,1,17,17,15,22,-7,15
+2024-12-21,Crystal Palace,Arsenal,H,1,5,0,17,16,18,26,-8,16
+2024-12-22,Leicester,Wolves,H,0,3,0,17,14,21,37,-16,17
+2024-12-22,Wolves,Leicester,A,3,0,3,17,12,27,40,-13,18
+2024-12-21,Ipswich,Newcastle,H,0,4,0,17,12,16,32,-16,19
+2024-12-22,Southampton,Fulham,A,0,0,1,17,6,11,36,-25,20
+2024-12-29,Liverpool,West Ham,A,5,0,3,18,45,45,17,28,1
+2024-12-27,Arsenal,Ipswich,H,1,0,3,18,36,35,16,19,2
+2024-12-26,Chelsea,Fulham,H,1,2,0,18,35,38,21,17,3
+2024-12-26,Nott'm Forest,Tottenham,H,1,0,3,18,34,24,19,5,4
+2024-12-26,Newcastle,Aston Villa,H,3,0,3,18,29,30,21,9,5
+2024-12-26,Bournemouth,Crystal Palace,H,0,0,1,18,29,27,21,6,6
+2024-12-26,Man City,Everton,H,1,1,1,18,28,30,26,4,7
+2024-12-26,Fulham,Chelsea,A,2,1,3,18,28,26,23,3,8
+2024-12-26,Aston Villa,Newcastle,A,0,3,0,18,28,26,29,-3,9
+2024-12-27,Brighton,Brentford,H,0,0,1,18,26,27,26,1,10
+2024-12-27,Brentford,Brighton,A,0,0,1,18,24,32,32,0,11
+2024-12-26,Tottenham,Nott'm Forest,A,0,1,0,18,23,39,26,13,12
+2024-12-26,West Ham,Southampton,A,1,0,3,18,23,23,30,-7,13
+2024-12-26,Man United,Wolves,A,0,2,0,18,22,21,24,-3,14
+2024-12-26,Crystal Palace,Bournemouth,A,0,0,1,18,17,18,26,-8,15
+2024-12-29,Everton,Nott'm Forest,H,0,2,0,18,17,15,24,-9,16
+2024-12-26,Wolves,Man United,H,2,0,3,18,15,29,40,-11,17
+2024-12-26,Leicester,Liverpool,A,1,3,0,18,14,22,40,-18,18
+2024-12-27,Ipswich,Arsenal,A,0,1,0,18,12,16,33,-17,19
+2024-12-26,Southampton,West Ham,H,0,1,0,18,6,11,37,-26,20
+2025-01-05,Liverpool,Man United,H,2,2,1,19,46,47,19,28,1
+2025-01-01,Arsenal,Brentford,A,3,1,3,19,39,38,17,21,2
+2024-12-29,Nott'm Forest,Everton,A,2,0,3,19,37,26,19,7,3
+2024-12-30,Chelsea,Ipswich,A,0,2,0,19,35,38,23,15,4
+2024-12-30,Newcastle,Man United,A,2,0,3,19,32,32,21,11,5
+2024-12-29,Man City,Leicester,A,2,0,3,19,31,32,26,6,6
+2024-12-29,Bournemouth,Fulham,A,2,2,1,19,30,29,23,6,7
+2024-12-29,Fulham,Bournemouth,H,2,2,1,19,29,28,25,3,8
+2024-12-30,Aston Villa,Brighton,H,2,2,1,19,29,28,31,-3,9
+2024-12-30,Brighton,Aston Villa,A,2,2,1,19,27,29,28,1,10
+2024-12-29,Tottenham,Wolves,H,2,2,1,19,24,41,28,13,11
+2025-01-01,Brentford,Arsenal,H,1,3,0,19,24,33,35,-2,12
+2024-12-29,West Ham,Liverpool,H,0,5,0,19,23,23,35,-12,13
+2024-12-30,Man United,Newcastle,H,0,2,0,19,22,21,26,-5,14
+2024-12-29,Crystal Palace,Southampton,H,2,1,3,19,20,20,27,-7,15
+2025-01-04,Everton,Bournemouth,A,0,1,0,19,17,15,25,-10,16
+2024-12-29,Wolves,Tottenham,A,2,2,1,19,16,31,42,-11,17
+2024-12-30,Ipswich,Chelsea,H,2,0,3,19,15,18,33,-15,18
+2024-12-29,Leicester,Man City,H,0,2,0,19,14,22,42,-20,19
+2024-12-29,Southampton,Crystal Palace,A,1,2,0,19,6,12,39,-27,20
+2025-01-14,Liverpool,Nott'm Forest,A,1,1,1,20,47,48,20,28,1
+2025-01-04,Arsenal,Brighton,A,1,1,1,20,40,39,18,21,2
+2025-01-06,Nott'm Forest,Wolves,A,3,0,3,20,40,29,19,10,3
+2025-01-04,Chelsea,Crystal Palace,A,1,1,1,20,36,39,24,15,4
+2025-01-04,Newcastle,Tottenham,A,2,1,3,20,35,34,22,12,5
+2025-01-04,Man City,West Ham,H,4,1,3,20,34,36,27,9,6
+2025-01-04,Bournemouth,Everton,H,1,0,3,20,33,30,23,7,7
+2025-01-04,Aston Villa,Leicester,H,2,1,3,20,32,30,32,-2,8
+2025-01-05,Fulham,Ipswich,H,2,2,1,20,30,30,27,3,9
+2025-01-04,Brighton,Arsenal,H,1,1,1,20,28,30,29,1,10
+2025-01-04,Brentford,Southampton,A,5,0,3,20,27,38,35,3,11
+2025-01-04,Tottenham,Newcastle,H,1,2,0,20,24,42,30,12,12
+2025-01-05,Man United,Liverpool,A,2,2,1,20,23,23,28,-5,13
+2025-01-04,West Ham,Man City,A,1,4,0,20,23,24,39,-15,14
+2025-01-04,Crystal Palace,Chelsea,H,1,1,1,20,21,21,28,-7,15
+2025-01-15,Everton,Aston Villa,H,0,1,0,20,17,15,26,-11,16
+2025-01-06,Wolves,Nott'm Forest,H,0,3,0,20,16,31,45,-14,17
+2025-01-05,Ipswich,Fulham,A,2,2,1,20,16,20,35,-15,18
+2025-01-04,Leicester,Aston Villa,A,1,2,0,20,14,23,44,-21,19
+2025-01-04,Southampton,Brentford,H,0,5,0,20,6,12,44,-32,20
+2025-01-18,Liverpool,Brentford,A,2,0,3,21,50,50,20,30,1
+2025-01-15,Arsenal,Tottenham,H,2,1,3,21,43,41,19,22,2
+2025-01-14,Nott'm Forest,Liverpool,H,1,1,1,21,41,30,20,10,3
+2025-01-15,Newcastle,Wolves,H,3,0,3,21,38,37,22,15,4
+2025-01-14,Chelsea,Bournemouth,H,2,2,1,21,37,41,26,15,5
+2025-01-14,Man City,Brentford,A,2,2,1,21,35,38,29,9,6
+2025-01-15,Aston Villa,Everton,A,1,0,3,21,35,31,32,-1,7
+2025-01-14,Bournemouth,Chelsea,A,2,2,1,21,34,32,25,7,8
+2025-01-16,Brighton,Ipswich,A,2,0,3,21,31,32,29,3,9
+2025-01-14,Fulham,West Ham,A,2,3,0,21,30,32,30,2,10
+2025-01-14,Brentford,Man City,H,2,2,1,21,28,40,37,3,11
+2025-01-16,Man United,Southampton,H,3,1,3,21,26,26,29,-3,12
+2025-01-14,West Ham,Fulham,H,3,2,3,21,26,27,41,-14,13
+2025-01-15,Tottenham,Arsenal,A,1,2,0,21,24,43,32,11,14
+2025-01-15,Crystal Palace,Leicester,A,2,0,3,21,24,23,28,-5,15
+2025-01-19,Everton,Tottenham,H,3,2,3,21,20,18,28,-10,16
+2025-01-15,Wolves,Newcastle,A,0,3,0,21,16,31,48,-17,17
+2025-01-16,Ipswich,Brighton,H,0,2,0,21,16,20,37,-17,18
+2025-01-15,Leicester,Crystal Palace,H,0,2,0,21,14,23,46,-23,19
+2025-01-16,Southampton,Man United,A,1,3,0,21,6,13,47,-34,20
+2025-01-25,Liverpool,Ipswich,H,4,1,3,22,53,54,21,33,1
+2025-01-18,Arsenal,Aston Villa,H,2,2,1,22,44,43,21,22,2
+2025-01-19,Nott'm Forest,Southampton,H,3,2,3,22,44,33,22,11,3
+2025-01-20,Chelsea,Wolves,H,3,1,3,22,40,44,27,17,4
+2025-01-19,Man City,Ipswich,A,6,0,3,22,38,44,29,15,5
+2025-01-18,Newcastle,Bournemouth,H,1,4,0,22,38,38,26,12,6
+2025-01-18,Bournemouth,Newcastle,A,4,1,3,22,37,36,26,10,7
+2025-01-18,Aston Villa,Arsenal,A,2,2,1,22,36,33,34,-1,8
+2025-01-19,Brighton,Man United,A,3,1,3,22,34,35,30,5,9
+2025-01-18,Fulham,Leicester,A,2,0,3,22,33,34,30,4,10
+2025-01-18,Brentford,Liverpool,H,0,2,0,22,28,40,39,1,11
+2025-01-18,Crystal Palace,West Ham,A,2,0,3,22,27,25,28,-3,12
+2025-01-19,Man United,Brighton,H,1,3,0,22,26,27,32,-5,13
+2025-01-18,West Ham,Crystal Palace,H,0,2,0,22,26,27,43,-16,14
+2025-01-19,Tottenham,Everton,A,2,3,0,22,24,45,35,10,15
+2025-01-25,Everton,Brighton,A,1,0,3,22,23,19,28,-9,16
+2025-01-20,Wolves,Chelsea,A,1,3,0,22,16,32,51,-19,17
+2025-01-19,Ipswich,Man City,H,0,6,0,22,16,20,43,-23,18
+2025-01-18,Leicester,Fulham,H,0,2,0,22,14,23,48,-25,19
+2025-01-19,Southampton,Nott'm Forest,A,2,3,0,22,6,15,50,-35,20
+2025-02-01,Liverpool,Bournemouth,A,2,0,3,23,56,56,21,35,1
+2025-01-25,Arsenal,Wolves,A,1,0,3,23,47,44,21,23,2
+2025-01-25,Nott'm Forest,Bournemouth,A,0,5,0,23,44,33,27,6,3
+2025-01-25,Man City,Chelsea,H,3,1,3,23,41,47,30,17,4
+2025-01-25,Newcastle,Southampton,A,3,1,3,23,41,41,27,14,5
+2025-01-25,Chelsea,Man City,A,1,3,0,23,40,45,30,15,6
+2025-01-25,Bournemouth,Nott'm Forest,H,5,0,3,23,40,41,26,15,7
+2025-01-26,Aston Villa,West Ham,H,1,1,1,23,37,34,35,-1,8
+2025-01-25,Brighton,Everton,H,0,1,0,23,34,35,31,4,9
+2025-01-26,Fulham,Man United,H,0,1,0,23,33,34,31,3,10
+2025-01-26,Brentford,Crystal Palace,A,2,1,3,23,31,42,40,2,11
+2025-01-26,Man United,Fulham,A,1,0,3,23,29,28,32,-4,12
+2025-01-26,Crystal Palace,Brentford,H,1,2,0,23,27,26,30,-4,13
+2025-01-26,West Ham,Aston Villa,A,1,1,1,23,27,28,44,-16,14
+2025-02-01,Everton,Leicester,H,4,0,3,23,26,23,28,-5,15
+2025-01-26,Tottenham,Leicester,H,1,2,0,23,24,46,37,9,16
+2025-01-26,Leicester,Tottenham,A,2,1,3,23,17,25,49,-24,17
+2025-01-25,Wolves,Arsenal,H,0,1,0,23,16,32,52,-20,18
+2025-01-25,Ipswich,Liverpool,A,1,4,0,23,16,21,47,-26,19
+2025-01-25,Southampton,Newcastle,H,1,3,0,23,6,16,53,-37,20
+2025-02-12,Liverpool,Everton,A,2,2,1,24,57,58,23,35,1
+2025-02-02,Arsenal,Man City,H,5,1,3,24,50,49,22,27,2
+2025-02-01,Nott'm Forest,Brighton,H,7,0,3,24,47,40,27,13,3
+2025-02-03,Chelsea,West Ham,H,2,1,3,24,43,47,31,16,4
+2025-02-02,Man City,Arsenal,A,1,5,0,24,41,48,35,13,5
+2025-02-01,Newcastle,Fulham,H,1,2,0,24,41,42,29,13,6
+2025-02-01,Bournemouth,Liverpool,H,0,2,0,24,40,41,28,13,7
+2025-02-01,Aston Villa,Wolves,A,0,2,0,24,37,34,37,-3,8
+2025-02-01,Fulham,Newcastle,A,2,1,3,24,36,36,32,4,9
+2025-02-01,Brighton,Nott'm Forest,A,0,7,0,24,34,35,38,-3,10
+2025-02-02,Brentford,Tottenham,H,0,2,0,24,31,42,42,0,11
+2025-02-02,Crystal Palace,Man United,A,2,0,3,24,30,28,30,-2,12
+2025-02-02,Man United,Crystal Palace,H,0,2,0,24,29,28,34,-6,13
+2025-02-02,Tottenham,Brentford,A,2,0,3,24,27,48,37,11,14
+2025-02-12,Everton,Liverpool,H,2,2,1,24,27,25,30,-5,15
+2025-02-03,West Ham,Chelsea,A,1,2,0,24,27,29,46,-17,16
+2025-02-01,Wolves,Aston Villa,H,2,0,3,24,19,34,52,-18,17
+2025-02-01,Leicester,Everton,A,0,4,0,24,17,25,53,-28,18
+2025-02-01,Ipswich,Southampton,H,1,2,0,24,16,22,49,-27,19
+2025-02-01,Southampton,Ipswich,A,2,1,3,24,9,18,54,-36,20
+2025-02-16,Liverpool,Wolves,H,2,1,3,25,60,60,24,36,1
+2025-02-15,Arsenal,Leicester,A,2,0,3,25,53,51,22,29,2
+2025-02-15,Nott'm Forest,Fulham,A,1,2,0,25,47,41,29,12,3
+2025-02-15,Man City,Newcastle,H,4,0,3,25,44,52,35,17,4
+2025-02-15,Bournemouth,Southampton,A,3,1,3,25,43,44,29,15,5
+2025-02-14,Chelsea,Brighton,A,0,3,0,25,43,47,34,13,6
+2025-02-15,Newcastle,Man City,A,0,4,0,25,41,42,33,9,7
+2025-02-15,Fulham,Nott'm Forest,H,2,1,3,25,39,38,33,5,8
+2025-02-15,Aston Villa,Ipswich,H,1,1,1,25,38,35,38,-3,9
+2025-02-14,Brighton,Chelsea,H,3,0,3,25,37,38,38,0,10
+2025-02-15,Brentford,West Ham,A,1,0,3,25,34,43,42,1,11
+2025-02-16,Tottenham,Man United,H,1,0,3,25,30,49,37,12,12
+2025-02-15,Crystal Palace,Everton,H,1,2,0,25,30,29,32,-3,13
+2025-02-15,Everton,Crystal Palace,A,2,1,3,25,30,27,31,-4,14
+2025-02-16,Man United,Tottenham,A,0,1,0,25,29,28,35,-7,15
+2025-02-15,West Ham,Brentford,H,0,1,0,25,27,29,47,-18,16
+2025-02-16,Wolves,Liverpool,A,1,2,0,25,19,35,54,-19,17
+2025-02-15,Ipswich,Aston Villa,A,1,1,1,25,17,23,50,-27,18
+2025-02-15,Leicester,Arsenal,H,0,2,0,25,17,25,55,-30,19
+2025-02-15,Southampton,Bournemouth,H,1,3,0,25,9,19,57,-38,20
+2025-02-19,Liverpool,Aston Villa,A,2,2,1,26,61,62,26,36,1
+2025-02-22,Arsenal,West Ham,H,0,1,0,26,53,51,23,28,2
+2025-02-23,Nott'm Forest,Newcastle,A,3,4,0,26,47,44,33,11,3
+2025-02-23,Man City,Liverpool,H,0,2,0,26,44,52,37,15,4
+2025-02-23,Newcastle,Nott'm Forest,H,4,3,3,26,44,46,36,10,5
+2025-02-22,Bournemouth,Wolves,H,0,1,0,26,43,44,30,14,6
+2025-02-22,Chelsea,Aston Villa,A,1,2,0,26,43,48,36,12,7
+2025-02-22,Brighton,Southampton,A,4,0,3,26,40,42,38,4,8
+2025-02-22,Fulham,Crystal Palace,H,0,2,0,26,39,38,35,3,9
+2025-02-19,Aston Villa,Liverpool,H,2,2,1,26,39,37,40,-3,10
+2025-02-21,Brentford,Leicester,A,4,0,3,26,37,47,42,5,11
+2025-02-22,Tottenham,Ipswich,A,4,1,3,26,33,53,38,15,12
+2025-02-22,Crystal Palace,Fulham,A,2,0,3,26,33,31,32,-1,13
+2025-02-22,Everton,Man United,H,2,2,1,26,31,29,33,-4,14
+2025-02-22,Man United,Everton,A,2,2,1,26,30,30,37,-7,15
+2025-02-22,West Ham,Arsenal,A,1,0,3,26,30,30,47,-17,16
+2025-02-22,Wolves,Bournemouth,A,1,0,3,26,22,36,54,-18,17
+2025-02-22,Ipswich,Tottenham,H,1,4,0,26,17,24,54,-30,18
+2025-02-21,Leicester,Brentford,H,0,4,0,26,17,25,59,-34,19
+2025-02-22,Southampton,Brighton,H,0,4,0,26,9,19,61,-42,20
+2025-02-23,Liverpool,Man City,A,2,0,3,27,64,64,26,38,1
+2025-02-26,Arsenal,Nott'm Forest,A,0,0,1,27,54,51,23,28,2
+2025-02-26,Nott'm Forest,Arsenal,H,0,0,1,27,48,44,33,11,3
+2025-02-26,Man City,Tottenham,A,1,0,3,27,47,53,37,16,4
+2025-02-25,Chelsea,Southampton,H,4,0,3,27,46,52,36,16,5
+2025-02-26,Newcastle,Liverpool,A,0,2,0,27,44,46,38,8,6
+2025-02-25,Bournemouth,Brighton,A,1,2,0,27,43,45,32,13,7
+2025-02-25,Brighton,Bournemouth,H,2,1,3,27,43,44,39,5,8
+2025-02-25,Fulham,Wolves,A,2,1,3,27,42,40,36,4,9
+2025-02-22,Aston Villa,Chelsea,H,2,1,3,27,42,39,41,-2,10
+2025-02-26,Brentford,Everton,H,1,1,1,27,38,48,43,5,11
+2025-02-25,Crystal Palace,Aston Villa,H,4,1,3,27,36,35,33,2,12
+2025-02-26,Tottenham,Man City,H,0,1,0,27,33,53,39,14,13
+2025-02-26,Man United,Ipswich,H,3,2,3,27,33,33,39,-6,14
+2025-02-27,West Ham,Leicester,H,2,0,3,27,33,32,47,-15,15
+2025-02-26,Everton,Brentford,A,1,1,1,27,32,30,34,-4,16
+2025-02-25,Wolves,Fulham,H,1,2,0,27,22,37,56,-19,17
+2025-02-26,Ipswich,Man United,A,2,3,0,27,17,26,57,-31,18
+2025-02-27,Leicester,West Ham,A,0,2,0,27,17,25,61,-36,19
+2025-02-25,Southampton,Chelsea,A,0,4,0,27,9,19,65,-46,20
+2025-02-26,Liverpool,Newcastle,H,2,0,3,28,67,66,26,40,1
+2025-03-09,Arsenal,Man United,A,1,1,1,28,55,52,24,28,2
+2025-03-08,Nott'm Forest,Man City,H,1,0,3,28,51,45,33,12,3
+2025-03-09,Chelsea,Leicester,H,1,0,3,28,49,53,36,17,4
+2025-03-08,Man City,Nott'm Forest,A,0,1,0,28,47,53,38,15,5
+2025-03-10,Newcastle,West Ham,A,1,0,3,28,47,47,38,9,6
+2025-03-08,Brighton,Fulham,H,2,1,3,28,46,46,40,6,7
+2025-03-09,Bournemouth,Tottenham,A,2,2,1,28,44,47,34,13,8
+2025-03-08,Fulham,Brighton,A,1,2,0,28,42,41,38,3,9
+2025-02-25,Aston Villa,Crystal Palace,A,1,4,0,28,42,40,45,-5,10
+2025-03-08,Crystal Palace,Ipswich,H,1,0,3,28,39,36,33,3,11
+2025-03-08,Brentford,Aston Villa,H,0,1,0,28,38,48,44,4,12
+2025-03-09,Tottenham,Bournemouth,H,2,2,1,28,34,55,41,14,13
+2025-03-09,Man United,Arsenal,H,1,1,1,28,34,34,40,-6,14
+2025-03-08,Everton,Wolves,A,1,1,1,28,33,31,35,-4,15
+2025-03-10,West Ham,Newcastle,H,0,1,0,28,33,32,48,-16,16
+2025-03-08,Wolves,Everton,H,1,1,1,28,23,38,57,-19,17
+2025-03-08,Ipswich,Crystal Palace,A,0,1,0,28,17,26,58,-32,18
+2025-03-09,Leicester,Chelsea,A,0,1,0,28,17,25,62,-37,19
+2025-03-08,Southampton,Liverpool,A,1,3,0,28,9,20,68,-48,20
+2025-03-08,Liverpool,Southampton,H,3,1,3,29,70,69,27,42,1
+2025-03-16,Arsenal,Chelsea,H,1,0,3,29,58,53,24,29,2
+2025-03-15,Nott'm Forest,Ipswich,A,4,2,3,29,54,49,35,14,3
+2025-04-02,Newcastle,Brentford,H,2,1,3,29,50,49,39,10,4
+2025-03-16,Chelsea,Arsenal,A,0,1,0,29,49,53,37,16,5
+2025-03-15,Man City,Brighton,H,2,2,1,29,48,55,40,15,6
+2025-03-15,Brighton,Man City,A,2,2,1,29,47,48,42,6,7
+2025-03-16,Fulham,Tottenham,H,2,0,3,29,45,43,38,5,8
+2025-03-08,Aston Villa,Brentford,A,1,0,3,29,45,41,45,-4,9
+2025-03-15,Bournemouth,Brentford,H,1,2,0,29,44,48,36,12,10
+2025-03-15,Brentford,Bournemouth,A,2,1,3,29,41,50,45,5,11
+2025-04-02,Crystal Palace,Southampton,A,1,1,1,29,40,37,34,3,12
+2025-03-16,Man United,Leicester,A,3,0,3,29,37,37,40,-3,13
+2025-03-16,Tottenham,Fulham,A,0,2,0,29,34,55,43,12,14
+2025-03-15,Everton,West Ham,H,1,1,1,29,34,32,36,-4,15
+2025-03-15,West Ham,Everton,A,1,1,1,29,34,33,49,-16,16
+2025-03-15,Wolves,Southampton,A,2,1,3,29,26,40,58,-18,17
+2025-03-15,Ipswich,Nott'm Forest,H,2,4,0,29,17,28,62,-34,18
+2025-03-16,Leicester,Man United,H,0,3,0,29,17,25,65,-40,19
+2025-03-15,Southampton,Wolves,H,1,2,0,29,9,21,70,-49,20
+2025-04-02,Liverpool,Everton,H,1,0,3,30,73,70,27,43,1
+2025-04-01,Arsenal,Fulham,H,2,1,3,30,61,55,25,30,2
+2025-04-01,Nott'm Forest,Man United,H,1,0,3,30,57,50,35,15,3
+2025-04-07,Newcastle,Leicester,A,3,0,3,30,53,52,39,13,4
+2025-04-03,Chelsea,Tottenham,H,1,0,3,30,52,54,37,17,5
+2025-04-02,Man City,Leicester,H,2,0,3,30,51,57,40,17,6
+2025-04-02,Aston Villa,Brighton,A,3,0,3,30,48,44,45,-1,7
+2025-04-02,Brighton,Aston Villa,H,0,3,0,30,47,48,45,3,8
+2025-04-01,Fulham,Arsenal,A,1,2,0,30,45,44,40,4,9
+2025-04-02,Bournemouth,Ipswich,H,1,2,0,30,44,49,38,11,10
+2025-04-05,Crystal Palace,Brighton,H,2,1,3,30,43,39,35,4,11
+2025-04-02,Brentford,Newcastle,A,1,2,0,30,41,51,47,4,12
+2025-04-01,Man United,Nott'm Forest,A,0,1,0,30,37,37,41,-4,13
+2025-04-03,Tottenham,Chelsea,A,0,1,0,30,34,55,44,11,14
+2025-04-02,Everton,Liverpool,A,0,1,0,30,34,32,37,-5,15
+2025-04-01,West Ham,Wolves,A,0,1,0,30,34,33,50,-17,16
+2025-04-01,Wolves,West Ham,H,1,0,3,30,29,41,58,-17,17
+2025-04-02,Ipswich,Bournemouth,A,2,1,3,30,20,30,63,-33,18
+2025-04-02,Leicester,Man City,A,0,2,0,30,17,25,67,-42,19
+2025-04-02,Southampton,Crystal Palace,H,1,1,1,30,10,22,71,-49,20
+2025-04-06,Liverpool,Fulham,A,2,3,0,31,73,72,30,42,1
+2025-04-05,Arsenal,Everton,A,1,1,1,31,62,56,26,30,2
+2025-04-05,Nott'm Forest,Aston Villa,A,1,2,0,31,57,51,37,14,3
+2025-04-13,Newcastle,Man United,H,4,1,3,31,56,56,40,16,4
+2025-04-06,Chelsea,Brentford,A,0,0,1,31,53,54,37,17,5
+2025-04-06,Man City,Man United,A,0,0,1,31,52,57,40,17,6
+2025-04-05,Aston Villa,Nott'm Forest,H,2,1,3,31,51,46,46,0,7
+2025-04-06,Fulham,Liverpool,H,3,2,3,31,48,47,42,5,8
+2025-04-05,Brighton,Crystal Palace,A,1,2,0,31,47,49,47,2,9
+2025-04-05,Bournemouth,West Ham,A,2,2,1,31,45,51,40,11,10
+2025-04-12,Crystal Palace,Man City,A,2,5,0,31,43,41,40,1,11
+2025-04-06,Brentford,Chelsea,H,0,0,1,31,42,51,47,4,12
+2025-04-06,Man United,Man City,H,0,0,1,31,38,37,41,-4,13
+2025-04-06,Tottenham,Southampton,H,3,1,3,31,37,58,45,13,14
+2025-04-05,Everton,Arsenal,H,1,1,1,31,35,33,38,-5,15
+2025-04-05,West Ham,Bournemouth,H,2,2,1,31,35,35,52,-17,16
+2025-04-05,Wolves,Ipswich,A,2,1,3,31,32,43,59,-16,17
+2025-04-05,Ipswich,Wolves,H,1,2,0,31,20,31,65,-34,18
+2025-04-07,Leicester,Newcastle,H,0,3,0,31,17,25,70,-45,19
+2025-04-06,Southampton,Tottenham,A,1,3,0,31,10,23,74,-51,20
+2025-04-13,Liverpool,West Ham,H,2,1,3,32,76,74,31,43,1
+2025-04-12,Arsenal,Brentford,H,1,1,1,32,63,57,27,30,2
+2025-04-16,Newcastle,Crystal Palace,H,5,0,3,32,59,61,40,21,3
+2025-04-12,Nott'm Forest,Everton,H,0,1,0,32,57,51,38,13,4
+2025-04-12,Man City,Crystal Palace,H,5,2,3,32,55,62,42,20,5
+2025-04-13,Chelsea,Ipswich,H,2,2,1,32,54,56,39,17,6
+2025-04-12,Aston Villa,Southampton,A,3,0,3,32,54,49,46,3,7
+2025-04-14,Bournemouth,Fulham,H,1,0,3,32,48,52,40,12,8
+2025-04-14,Fulham,Bournemouth,A,0,1,0,32,48,47,43,4,9
+2025-04-12,Brighton,Leicester,H,2,2,1,32,48,51,49,2,10
+2025-04-12,Brentford,Arsenal,A,1,1,1,32,43,52,48,4,11
+2025-04-16,Crystal Palace,Newcastle,A,0,5,0,32,43,41,45,-4,12
+2025-04-12,Everton,Nott'm Forest,A,1,0,3,32,38,34,38,-4,13
+2025-04-13,Man United,Newcastle,A,1,4,0,32,38,38,45,-7,14
+2025-04-13,Tottenham,Wolves,A,2,4,0,32,37,60,49,11,15
+2025-04-13,Wolves,Tottenham,H,4,2,3,32,35,47,61,-14,16
+2025-04-13,West Ham,Liverpool,A,1,2,0,32,35,36,54,-18,17
+2025-04-13,Ipswich,Chelsea,A,2,2,1,32,21,33,67,-34,18
+2025-04-12,Leicester,Brighton,A,2,2,1,32,18,27,72,-45,19
+2025-04-12,Southampton,Aston Villa,H,0,3,0,32,10,23,77,-54,20
+2025-04-20,Liverpool,Leicester,A,1,0,3,33,79,75,31,44,1
+2025-04-20,Arsenal,Ipswich,A,4,0,3,33,66,61,27,34,2
+2025-04-21,Nott'm Forest,Tottenham,A,2,1,3,33,60,53,39,14,3
+2025-04-19,Newcastle,Aston Villa,A,1,4,0,33,59,62,44,18,4
+2025-04-19,Man City,Everton,A,2,0,3,33,58,64,42,22,5
+2025-04-20,Chelsea,Fulham,A,2,1,3,33,57,58,40,18,6
+2025-04-19,Aston Villa,Newcastle,H,4,1,3,33,57,53,47,6,7
+2025-04-19,Bournemouth,Crystal Palace,A,0,0,1,33,49,52,40,12,8
+2025-04-20,Fulham,Chelsea,H,1,2,0,33,48,48,45,3,9
+2025-04-19,Brighton,Brentford,A,2,4,0,33,48,53,53,0,10
+2025-04-19,Brentford,Brighton,H,4,2,3,33,46,56,50,6,11
+2025-04-19,Crystal Palace,Bournemouth,H,0,0,1,33,44,41,45,-4,12
+2025-04-19,Everton,Man City,H,0,2,0,33,38,34,40,-6,13
+2025-04-20,Man United,Wolves,H,0,1,0,33,38,38,46,-8,14
+2025-04-20,Wolves,Man United,A,1,0,3,33,38,48,61,-13,15
+2025-04-21,Tottenham,Nott'm Forest,H,1,2,0,33,37,61,51,10,16
+2025-04-19,West Ham,Southampton,H,1,1,1,33,36,37,55,-18,17
+2025-04-20,Ipswich,Arsenal,H,0,4,0,33,21,33,71,-38,18
+2025-04-20,Leicester,Liverpool,H,0,1,0,33,18,27,73,-46,19
+2025-04-19,Southampton,West Ham,A,1,1,1,33,11,24,78,-54,20
+2025-04-27,Liverpool,Tottenham,H,5,1,3,34,82,80,32,48,1
+2025-04-23,Arsenal,Crystal Palace,H,2,2,1,34,67,63,29,34,2
+2025-04-26,Newcastle,Ipswich,H,3,0,3,34,62,65,44,21,3
+2025-04-22,Man City,Aston Villa,H,2,1,3,34,61,66,43,23,4
+2025-04-26,Chelsea,Everton,H,1,0,3,34,60,59,40,19,5
+2025-05-01,Nott'm Forest,Brentford,H,0,2,0,34,60,53,41,12,6
+2025-04-22,Aston Villa,Man City,A,1,2,0,34,57,54,49,5,7
+2025-04-26,Fulham,Southampton,A,2,1,3,34,51,50,46,4,8
+2025-04-26,Brighton,West Ham,H,3,2,3,34,51,56,55,1,9
+2025-04-27,Bournemouth,Man United,H,1,1,1,34,50,53,41,12,10
+2025-05-01,Brentford,Nott'm Forest,A,2,0,3,34,49,58,50,8,11
+2025-04-23,Crystal Palace,Arsenal,A,2,2,1,34,45,43,47,-4,12
+2025-04-26,Wolves,Leicester,H,3,0,3,34,41,51,61,-10,13
+2025-04-27,Man United,Bournemouth,A,1,1,1,34,39,39,47,-8,14
+2025-04-26,Everton,Chelsea,A,0,1,0,34,38,34,41,-7,15
+2025-04-27,Tottenham,Liverpool,A,1,5,0,34,37,62,56,6,16
+2025-04-26,West Ham,Brighton,A,2,3,0,34,36,39,58,-19,17
+2025-04-26,Ipswich,Newcastle,A,0,3,0,34,21,33,74,-41,18
+2025-04-26,Leicester,Wolves,A,0,3,0,34,18,27,76,-49,19
+2025-04-26,Southampton,Fulham,H,1,2,0,34,11,25,80,-55,20
+2025-05-04,Liverpool,Chelsea,A,1,3,0,35,82,81,35,46,1
+2025-05-03,Arsenal,Bournemouth,H,1,2,0,35,67,64,31,33,2
+2025-05-02,Man City,Wolves,H,1,0,3,35,64,67,43,24,3
+2025-05-04,Newcastle,Brighton,A,1,1,1,35,63,66,45,21,4
+2025-05-04,Chelsea,Liverpool,H,3,1,3,35,63,62,41,21,5
+2025-05-05,Nott'm Forest,Crystal Palace,A,1,1,1,35,61,54,42,12,6
+2025-05-03,Aston Villa,Fulham,H,1,0,3,35,60,55,49,6,7
+2025-05-03,Bournemouth,Arsenal,A,2,1,3,35,53,55,42,13,8
+2025-05-04,Brentford,Man United,H,4,3,3,35,52,62,53,9,9
+2025-05-04,Brighton,Newcastle,H,1,1,1,35,52,57,56,1,10
+2025-05-03,Fulham,Aston Villa,A,0,1,0,35,51,50,47,3,11
+2025-05-05,Crystal Palace,Nott'm Forest,H,1,1,1,35,46,44,48,-4,12
+2025-05-02,Wolves,Man City,A,0,1,0,35,41,51,62,-11,13
+2025-05-03,Everton,Ipswich,H,2,2,1,35,39,36,43,-7,14
+2025-05-04,Man United,Brentford,A,3,4,0,35,39,42,51,-9,15
+2025-05-04,Tottenham,West Ham,A,1,1,1,35,38,63,57,6,16
+2025-05-04,West Ham,Tottenham,H,1,1,1,35,37,40,59,-19,17
+2025-05-03,Ipswich,Everton,A,2,2,1,35,22,35,76,-41,18
+2025-05-03,Leicester,Southampton,H,2,0,3,35,21,29,76,-47,19
+2025-05-03,Southampton,Leicester,A,0,2,0,35,11,25,82,-57,20
+2025-05-11,Liverpool,Arsenal,H,2,2,1,36,83,83,37,46,1
+2025-05-11,Arsenal,Liverpool,A,2,2,1,36,68,66,33,33,2
+2025-05-11,Newcastle,Chelsea,H,2,0,3,36,66,68,45,23,3
+2025-05-10,Man City,Southampton,A,0,0,1,36,65,67,43,24,4
+2025-05-11,Chelsea,Newcastle,A,0,2,0,36,63,62,43,19,5
+2025-05-10,Aston Villa,Bournemouth,A,1,0,3,36,63,56,49,7,6
+2025-05-11,Nott'm Forest,Leicester,H,2,2,1,36,62,56,44,12,7
+2025-05-10,Brentford,Ipswich,A,1,0,3,36,55,63,53,10,8
+2025-05-10,Brighton,Wolves,A,2,0,3,36,55,59,56,3,9
+2025-05-10,Bournemouth,Aston Villa,H,0,1,0,36,53,55,43,12,10
+2025-05-10,Fulham,Everton,H,1,3,0,36,51,51,50,1,11
+2025-05-11,Crystal Palace,Tottenham,A,2,0,3,36,49,46,48,-2,12
+2025-05-10,Everton,Fulham,A,3,1,3,36,42,39,44,-5,13
+2025-05-10,Wolves,Brighton,H,0,2,0,36,41,51,64,-13,14
+2025-05-11,West Ham,Man United,A,2,0,3,36,40,42,59,-17,15
+2025-05-11,Man United,West Ham,H,0,2,0,36,39,42,53,-11,16
+2025-05-11,Tottenham,Crystal Palace,H,0,2,0,36,38,63,59,4,17
+2025-05-10,Ipswich,Brentford,H,0,1,0,36,22,35,77,-42,18
+2025-05-11,Leicester,Nott'm Forest,A,2,2,1,36,22,31,78,-47,19
+2025-05-10,Southampton,Man City,H,0,0,1,36,12,25,82,-57,20
+2025-05-19,Liverpool,Brighton,A,2,3,0,37,83,85,40,45,1
+2025-05-18,Arsenal,Newcastle,H,1,0,3,37,71,67,33,34,2
+2025-05-20,Man City,Bournemouth,H,3,1,3,37,68,70,44,26,3
+2025-05-18,Newcastle,Arsenal,A,0,1,0,37,66,68,46,22,4
+2025-05-16,Chelsea,Man United,H,1,0,3,37,66,63,43,20,5
+2025-05-16,Aston Villa,Tottenham,H,2,0,3,37,66,58,49,9,6
+2025-05-18,Nott'm Forest,West Ham,A,2,1,3,37,65,58,45,13,7
+2025-05-19,Brighton,Liverpool,H,3,2,3,37,58,62,58,4,8
+2025-05-18,Brentford,Fulham,H,2,3,0,37,55,65,56,9,9
+2025-05-18,Fulham,Brentford,A,3,2,3,37,54,54,52,2,10
+2025-05-20,Bournemouth,Man City,A,1,3,0,37,53,56,46,10,11
+2025-05-20,Crystal Palace,Wolves,H,4,2,3,37,52,50,50,0,12
+2025-05-18,Everton,Southampton,H,2,0,3,37,45,41,44,-3,13
+2025-05-20,Wolves,Crystal Palace,A,2,4,0,37,41,53,68,-15,14
+2025-05-18,West Ham,Nott'm Forest,H,1,2,0,37,40,43,61,-18,15
+2025-05-16,Man United,Chelsea,A,0,1,0,37,39,42,54,-12,16
+2025-05-16,Tottenham,Aston Villa,A,0,2,0,37,38,63,61,2,17
+2025-05-18,Leicester,Ipswich,H,2,0,3,37,25,33,78,-45,18
+2025-05-18,Ipswich,Leicester,A,0,2,0,37,22,35,79,-44,19
+2025-05-18,Southampton,Everton,A,0,2,0,37,12,25,84,-59,20
+2025-05-25,Liverpool,Crystal Palace,H,1,1,1,38,84,86,41,45,1
+2025-05-25,Arsenal,Southampton,A,2,1,3,38,74,69,34,35,2
+2025-05-25,Man City,Fulham,A,2,0,3,38,71,72,44,28,3
+2025-05-25,Chelsea,Nott'm Forest,A,1,0,3,38,69,64,43,21,4
+2025-05-25,Newcastle,Everton,H,0,1,0,38,66,68,47,21,5
+2025-05-25,Aston Villa,Man United,A,0,2,0,38,66,58,51,7,6
+2025-05-25,Nott'm Forest,Chelsea,H,0,1,0,38,65,58,46,12,7
+2025-05-25,Brighton,Tottenham,A,4,1,3,38,61,66,59,7,8
+2025-05-25,Bournemouth,Leicester,H,2,0,3,38,56,58,46,12,9
+2025-05-25,Brentford,Wolves,A,1,1,1,38,56,66,57,9,10
+2025-05-25,Fulham,Man City,H,0,2,0,38,54,54,54,0,11
+2025-05-25,Crystal Palace,Liverpool,A,1,1,1,38,53,51,51,0,12
+2025-05-25,Everton,Newcastle,A,1,0,3,38,48,42,44,-2,13
+2025-05-25,West Ham,Ipswich,A,3,1,3,38,43,46,62,-16,14
+2025-05-25,Man United,Aston Villa,H,2,0,3,38,42,44,54,-10,15
+2025-05-25,Wolves,Brentford,H,1,1,1,38,42,54,69,-15,16
+2025-05-25,Tottenham,Brighton,H,1,4,0,38,38,64,65,-1,17
+2025-05-25,Leicester,Bournemouth,A,0,2,0,38,25,33,80,-47,18
+2025-05-25,Ipswich,West Ham,H,1,3,0,38,22,36,82,-46,19
+2025-05-25,Southampton,Arsenal,H,1,2,0,38,12,26,86,-60,20
