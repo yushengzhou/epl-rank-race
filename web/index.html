@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="dark" />
     <meta
       name="description"
-      content="Premier League seasons match by match: where every club stood, against where the market expected it to be."
+      content="Premier League seasons match by match: where every club stood, against where pre-match odds expected it to be."
     />
     <title>Premier League rank race: actual vs expected</title>
     <link rel="icon" href="data:," />
@@ -19,52 +19,66 @@
           <select id="season" aria-label="Season"></select>
         </div>
         <h1>Where every club stood, match by match, against where the market expected it</h1>
+        <p class="lede">
+          <span class="key-solid" aria-hidden="true"></span> Solid line: where a club actually stood.
+          <span class="key-dashed" aria-hidden="true"></span> Dashed line: where pre-match betting odds expected it to
+          be. "The market" here means those pre-match odds.
+        </p>
         <div class="controls">
           <div class="seg" role="group" aria-label="Chart view">
             <button type="button" data-view="position" aria-pressed="true">Position</button>
             <button type="button" data-view="points" aria-pressed="false">Points</button>
-            <button type="button" data-view="ht" aria-pressed="false">Half-time table</button>
+            <button type="button" data-view="ht" aria-pressed="false">If games ended at half-time</button>
           </div>
           <button type="button" id="compare" class="chip-btn" aria-pressed="false">Compare up to 3</button>
           <button type="button" id="clear" class="chip-btn" hidden>Clear</button>
         </div>
-        <div id="clubs" class="club-list" role="group" aria-label="Clubs, in final table order"></div>
+        <p class="clubs-label" id="clubs-label">Clubs, ordered by final position</p>
+        <div id="clubs" class="club-list" role="group" aria-labelledby="clubs-label"></div>
       </header>
 
       <main class="layout">
         <section class="chart-col" aria-label="Chart">
+          <p id="prompt" class="prompt-line"></p>
+          <p class="scroll-hint">Swipe the chart sideways to see the whole season.</p>
           <div class="chart-scroll" id="chart-scroll">
             <div class="chart-wrap" id="chart-wrap">
               <svg id="chart" role="img" tabindex="0"></svg>
-              <div id="prompt" class="prompt">
-                <strong>Click a club</strong>
-                <span>to see its season: actual line, market expectation, and its chances along the way.</span>
-              </div>
-              <div id="tip" class="tip" role="status" aria-live="polite" hidden></div>
+              <p class="games-note sticky-left">
+                Positions compare clubs after the same number of games, not on the same date.
+              </p>
+              <div class="fate-head sticky-left" id="fate-head"></div>
+              <svg id="fate" aria-hidden="true"></svg>
+              <div id="tip" class="tip" hidden></div>
             </div>
           </div>
-          <p class="scroll-hint">Swipe the chart sideways to see the whole season.</p>
         </section>
 
-        <aside class="card" id="card" aria-live="polite"></aside>
+        <aside class="card" id="card"></aside>
       </main>
+      <div id="live" class="sr-only" aria-live="polite"></div>
 
       <details class="howto" id="howto">
         <summary>How to read this</summary>
         <ul>
           <li><b>Solid line</b>: the club's actual league position (or points) after each of its matches.</li>
           <li>
-            <b>Dashed line</b>: where it would have been if every match had earned the points the market
-            expected, from the closing odds with the bookmaker margin removed.
+            <b>Dashed line</b>: where it would have been if every match had earned the points the market expected.
+            "The market" means pre-match betting odds (closing odds, with the bookmaker margin removed). Points
+            deductions count on both lines.
           </li>
           <li>
             <b>Chances strip</b> (below the chart): after each match, the chance of finishing in the Champions
-            League places or being relegated, as it looked at that moment. It comes from 10,000 simulated
-            endings of the season, using only matches already played, never later results. In the first weeks
-            the model knows only a match or two per club, so those early chances are rough.
+            League places or being relegated, as it looked at that moment. It is our own simulation (10,000 runs
+            of the rest of the season) from team strengths read off the odds of matches already played, never
+            later results. In the first weeks the model knows only a match or two per club, so those early chances
+            are rough (shaded).
           </li>
-          <li>"Match 12" is the club's 12th league match, so clubs with postponed games line up by games played.</li>
-          <li>Half-time table: the table if every match had ended at half-time.</li>
+          <li>
+            "Match 12" is the club's 12th league match. Positions compare clubs after the same number of games, not
+            on the same date, so they can differ from the official table on a given day.
+          </li>
+          <li>"If games ended at half-time": the table if every match had finished at the half-time score.</li>
         </ul>
       </details>
 

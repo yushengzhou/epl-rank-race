@@ -15,5 +15,8 @@
   },
   "dependencies": {
     "d3": "7.9.2"
+  },
+  "engines": {
+    "node": ">=22.12"
   }
 }

@@ -12,6 +12,11 @@ test("landing: all 20 lines grey, prompt, credit, no horizontal page scroll", as
   await expect(page.locator(".sel")).toHaveCount(0);
   await expect(page.locator("#prompt")).toBeVisible();
   await expect(page.locator("#prompt")).toContainText("Click a club");
+  await expect(page.locator(".lede")).toContainText("pre-match betting odds");
+  await expect(page.locator(".clubs-label")).toContainText("ordered by final position");
+  await expect(page.locator(".games-note")).toContainText("same number of games, not on the same date");
+  // every club keeps its end label
+  await expect(page.locator(".end-label")).toHaveCount(20);
   await expect(page.locator("footer")).toContainText("football-data.co.uk");
   await expect(page.locator("footer")).toContainText("market expectation");
   await expect(page.locator(".club-pill")).toHaveCount(20);
@@ -28,11 +33,17 @@ test("hover pre-lights a line (desktop)", async ({ page }, testInfo) => {
 test("select a club: coloured line, expected line, card, fate strip", async ({ page }) => {
   await page.locator('.club-pill[data-code="NFO"]').click();
   await expect(page.locator('.sel[data-code="NFO"]')).toHaveCount(1);
-  await expect(page.locator("#prompt")).toBeHidden();
+  await expect(page.locator("#prompt")).not.toContainText("Click a club");
   await expect(page.locator("#card")).toContainText("Nottingham Forest");
+  await expect(page.locator(".end-labels text", { hasText: /^NFO$/ })).toHaveCount(1);
+  await expect(page.locator(".end-labels text", { hasText: "NFO expected" })).toHaveCount(1);
+  await expect(page.locator(".end-label")).toHaveCount(19);
+  await expect(page.locator("#card")).toContainText("Market-expected points");
+  await expect(page.locator("#card")).toContainText(/oldest/i);
   await expect(page.locator("#card")).toContainText("Final position");
   await expect(page.locator("#card .form span")).toHaveCount(38);
-  await expect(page.locator(".fate-title").first()).toContainText("CHAMPIONS LEAGUE");
+  await expect(page.locator("#fate-head")).toContainText("our simulation from match odds");
+  await expect(page.locator(".lane-label").first()).toContainText("CHAMPIONS LEAGUE");
   await expect(page).toHaveURL(/clubs=NFO/);
 });
 
@@ -49,7 +60,7 @@ test("clicking or tapping a line selects its club", async ({ page }, testInfo) =
   else await page.mouse.click(pt.x, pt.y);
   // lines cross, so the club on top at that pixel is selected; one club must be
   await expect(page.locator(".sel")).toHaveCount(1);
-  await expect(page.locator("#prompt")).toBeHidden();
+  await expect(page.locator("#prompt")).not.toContainText("Click a club");
 });
 
 test("view toggles and season picker", async ({ page }) => {
@@ -57,8 +68,12 @@ test("view toggles and season picker", async ({ page }) => {
   await page.getByRole("button", { name: "Points", exact: true }).click();
   await expect(page.getByRole("button", { name: "Points", exact: true })).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator(".axis-title").first()).toHaveText("POINTS");
-  await page.getByRole("button", { name: "Half-time table" }).click();
-  await expect(page.locator(".axis-title").first()).toHaveText("HALF-TIME TABLE POSITION");
+  const ht = page.getByRole("button", { name: "If games ended at half-time" });
+  await ht.click();
+  await expect(page.locator(".axis-title").first()).toHaveText("POSITION IF GAMES ENDED AT HALF-TIME");
+  await expect(page.locator(".zone-label")).toHaveCount(0);
+  await expect(page.locator(".exp-line")).toHaveCount(0);
+  await expect(page.locator("#card")).not.toContainText("Dashed line");
   await page.getByRole("button", { name: "Position" }).click();
   await page.locator("#season").selectOption("2019-20");
   await expect(page.locator(".kicker select")).toHaveValue("2019-20");
@@ -102,13 +117,15 @@ test("point details on hover or tap", async ({ page }, testInfo) => {
   else await dot.hover();
   await expect(page.locator("#tip")).toBeVisible();
   await expect(page.locator("#tip")).toContainText("Match 10");
-  await expect(page.locator("#tip")).toContainText("pts");
+  await expect(page.locator("#tip")).toContainText("after 10 games each");
 });
 
 test("phone layout: card below chart, chart scrolls sideways", async ({ page }, testInfo) => {
   test.skip(!isPhone(testInfo), "phone only");
   await page.locator('.club-pill[data-code="NFO"]').tap();
+  const hint = await page.locator(".scroll-hint").boundingBox();
   const chart = await page.locator("#chart-scroll").boundingBox();
+  expect(hint.y).toBeLessThan(chart.y);
   const card = await page.locator("#card").boundingBox();
   expect(card.y).toBeGreaterThan(chart.y + chart.height - 1);
   const scrollable = await page
@@ -129,6 +146,11 @@ test("points deductions are explained on the card", async ({ page }) => {
   await page.goto("./#season=2023-24&clubs=EVE");
   await expect(page.locator("#card")).toContainText("Everton");
   await expect(page.locator("#card")).toContainText("deduction of 8");
+  const marks = page.locator('.sel[data-code="EVE"] .adj-mark');
+  await expect(marks).toHaveCount(3);
+  await marks.first().focus();
+  await expect(page.locator("#tip")).toContainText("Points deduction");
+  await expect(page.locator("#tip")).toContainText("17 Nov 2023");
 });
 
 test("curated turning points show as markers and in the card", async ({ page }) => {
