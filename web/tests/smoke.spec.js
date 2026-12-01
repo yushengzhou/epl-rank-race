@@ -130,3 +130,18 @@ test("points deductions are explained on the card", async ({ page }) => {
   await expect(page.locator("#card")).toContainText("Everton");
   await expect(page.locator("#card")).toContainText("deduction of 8");
 });
+
+test("curated turning points show as markers and in the card", async ({ page }) => {
+  // inject a test entry; the real data/turning_points.yaml starts empty
+  await page.route("**/data/2024-25.json", async (route) => {
+    const res = await route.fetch();
+    const json = await res.json();
+    json.turning_points = [
+      { season: "2024-25", club: "NFO", round: 10, note: "Test marker", source: "https://example.org/" },
+    ];
+    await route.fulfill({ response: res, json });
+  });
+  await page.goto("./?tp=1#season=2024-25&clubs=NFO");
+  await expect(page.locator('.sel[data-code="NFO"] circle.tp')).toHaveCount(1);
+  await expect(page.locator("#card")).toContainText("Test marker");
+});

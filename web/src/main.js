@@ -262,16 +262,14 @@ function renderChart() {
       .attr("fill", "var(--rel-band)");
     g.append("text")
       .attr("class", "zone-label")
-      .attr("x", L.m.left + L.iw / 2)
+      .attr("x", L.m.left + 4)
       .attr("y", y(0.5) + 12)
-      .attr("text-anchor", "middle")
       .attr("fill", "#7F9FCF")
       .text(`CHAMPIONS LEAGUE (TOP ${d.cl_places})`);
     g.append("text")
       .attr("class", "zone-label")
-      .attr("x", L.m.left + L.iw / 2)
+      .attr("x", L.m.left + 4)
       .attr("y", y(20.5) - 5)
-      .attr("text-anchor", "middle")
       .attr("fill", "#D08595")
       .text("RELEGATION");
   }
@@ -665,11 +663,20 @@ function showTip(code, i, pinned) {
   const scale = wrap.clientWidth / L.width || 1;
   const tw = tip.offsetWidth;
   const th = tip.offsetHeight;
+  // keep the tooltip inside the visible part of the (possibly side-scrolled) chart
+  const sc = $("chart-scroll");
+  const visL = sc.scrollLeft + 4;
+  const visR = sc.scrollLeft + Math.min(sc.clientWidth, wrap.clientWidth) - 4;
   let left = xPos * scale + 14;
-  if (left + tw > wrap.clientWidth - 4) left = xPos * scale - tw - 14;
+  if (left + tw > visR) left = xPos * scale - tw - 14;
+  if (left < visL) left = Math.max(visL, visR - tw);
   let top = yPos * scale - th / 2;
+  if (left <= xPos * scale && left + tw >= xPos * scale) {
+    // no room beside the point (phone): put the tooltip above or below it
+    top = yPos * scale - th - 14 >= 4 ? yPos * scale - th - 14 : yPos * scale + 14;
+  }
   top = Math.max(4, Math.min(top, wrap.clientHeight - th - 4));
-  tip.style.left = `${Math.max(4, left)}px`;
+  tip.style.left = `${left}px`;
   tip.style.top = `${top}px`;
 }
 

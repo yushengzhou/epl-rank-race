@@ -166,8 +166,21 @@ button {
   touch-action: pan-x pan-y;
 }
 
+#chart {
+  -webkit-tap-highlight-color: transparent;
+}
+
+#chart:focus {
+  outline: none;
+}
+
 #chart:focus-visible {
-  outline-offset: 4px;
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+
+#chart :focus {
+  outline: none;
 }
 
 .prompt {
