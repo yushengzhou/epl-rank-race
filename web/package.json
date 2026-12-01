@@ -1,0 +1,19 @@
+{
+  "name": "epl-rank-race-web",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "vite": "8.4.0"
+  },
+  "dependencies": {
+    "d3": "7.9.2"
+  }
+}
