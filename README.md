@@ -6,7 +6,7 @@ position, and its chances of a Champions League place or relegation as they look
 
 ![Nottingham Forest, 2024-25: actual position (solid) against market expectation (dashed)](docs/figure.png)
 
-Site: https://yushengzhou.github.io/epl-rank-race/ (live once Pages is enabled)
+Site: https://yushengzhou.github.io/epl-rank-race/
 
 ## Data sources
 
@@ -14,6 +14,8 @@ Site: https://yushengzhou.github.io/epl-rank-race/ (live once Pages is enabled)
   closing average odds. Odds are used only as a measure of market expectation.
 - Wikipedia season pages (e.g. [2024-25 Premier League](https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League)):
   official final tables, used in tests to check the computed tables.
+
+License: MIT (code). Data belongs to its sources listed above.
 
 ## Rebuild
 
