@@ -5,6 +5,10 @@ Usage::
     uv run python -m epl_rank_race.build                 # all seasons, 10,000 simulations
     uv run python -m epl_rank_race.build 2024-25         # one season
     uv run python -m epl_rank_race.build --sims 2000     # quicker, noisier fate band
+
+The full build (six seasons, about 215 cut-offs each, 10,000 simulated seasons
+per cut-off) takes about 50 s on an Apple M2 laptop; output is deterministic
+(fixed seeds), so re-running it without new data changes no files.
 """
 
 from __future__ import annotations
