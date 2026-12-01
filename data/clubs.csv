@@ -1,0 +1,28 @@
+name,full_name,code,primary,display,note
+Arsenal,Arsenal,ARS,#EF0107,#EF0107,
+Aston Villa,Aston Villa,AVL,#670E36,#C8457A,claret lightened for the dark background
+Bournemouth,AFC Bournemouth,BOU,#DA291C,#DA291C,
+Brentford,Brentford,BRE,#E30613,#E30613,
+Brighton,Brighton & Hove Albion,BHA,#0057B8,#2F7DE1,blue lightened for the dark background
+Burnley,Burnley,BUR,#6C1D45,#B5498A,claret lightened for the dark background
+Chelsea,Chelsea,CHE,#034694,#3C74E6,blue lightened for the dark background
+Crystal Palace,Crystal Palace,CRY,#1B458F,#4C77D6,blue lightened for the dark background
+Everton,Everton,EVE,#003399,#4A6CF7,blue lightened for the dark background
+Fulham,Fulham,FUL,#FFFFFF,#EDEDED,white softened slightly
+Ipswich,Ipswich Town,IPS,#3A64A3,#5A86CC,blue lightened for the dark background
+Leeds,Leeds United,LEE,#FFFFFF,#F5F1DC,white warmed slightly to tell it apart from other white kits
+Leicester,Leicester City,LEI,#003090,#3F6BEF,blue lightened for the dark background
+Liverpool,Liverpool,LIV,#C8102E,#E0213D,red lightened slightly for the dark background
+Luton,Luton Town,LUT,#F78F1E,#F78F1E,
+Man City,Manchester City,MCI,#6CABDD,#6CABDD,
+Man United,Manchester United,MUN,#DA291C,#DA291C,
+Newcastle,Newcastle United,NEW,#241F20,#C9C9C9,black is invisible on the dark background; shown as light grey (black-and-white stripes)
+Norwich,Norwich City,NOR,#FFF200,#FFF200,
+Nott'm Forest,Nottingham Forest,NFO,#DD0000,#E5212B,red lightened slightly for the dark background
+Sheffield United,Sheffield United,SHU,#EE2737,#EE2737,
+Southampton,Southampton,SOU,#D71920,#E2363C,red lightened slightly for the dark background
+Tottenham,Tottenham Hotspur,TOT,#132257,#8C9FE0,navy lightened strongly for the dark background
+Watford,Watford,WAT,#FBEE23,#FBEE23,
+West Brom,West Bromwich Albion,WBA,#122F67,#6F8FD6,navy lightened strongly for the dark background
+West Ham,West Ham United,WHU,#7A263A,#C8506B,claret lightened for the dark background
+Wolves,Wolverhampton Wanderers,WOL,#FDB913,#FDB913,

@@ -1,0 +1,18 @@
+# Curated turning points. ONLY entries in this file appear on the site.
+#
+# How to add one:
+#   1. Run the pipeline; read candidates/<season>.csv.
+#   2. Pick a moment worth telling, check it against a reliable source.
+#   3. Add an entry below: season label, club code (see data/clubs.csv),
+#      round (the club's k-th league match of the season, as in the CSV),
+#      a one-line note, and the source link.
+#
+# Example of the format (commented out on purpose; not a curated entry):
+#
+# - season: "2024-25"
+#   club: XXX
+#   round: 10
+#   note: "One line saying what happened and why it mattered."
+#   source: "https://example.org/match-report"
+
+points: []
