@@ -1,7 +1,8 @@
 """Static bump chart: one team highlighted, the rest grey."""
 import sys
-import pandas as pd
+
 import matplotlib.pyplot as plt
+import pandas as pd
 
 table, team, out = sys.argv[1], sys.argv[2], sys.argv[3]
 g = pd.read_csv(table)

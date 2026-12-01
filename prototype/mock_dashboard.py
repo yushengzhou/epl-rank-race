@@ -1,9 +1,10 @@
 """Static mock of the v1 dashboard look (dark, data-dense) for one highlighted team.
 Usage: python mock_dashboard.py <season E0.csv> <team> <code> <hex colour> <out.png>"""
 import sys
+
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
 src, TEAM, CODE, COL, out = sys.argv[1:6]
@@ -22,8 +23,8 @@ rows = []
 for k, r in m.iterrows():
     for t, gf, ga, sot, xp, venue in [(r.HomeTeam, r.FTHG, r.FTAG, r.HST, 3*p[k,0]+p[k,1], "H"),
                                       (r.AwayTeam, r.FTAG, r.FTHG, r.AST, 3*p[k,2]+p[k,1], "A")]:
-        rows.append(dict(i=k, team=t, gf=gf, ga=ga, sot=sot, xp=xp,
-                         pts=3 if gf > ga else 1 if gf == ga else 0))
+        rows.append({"i": k, "team": t, "gf": gf, "ga": ga, "sot": sot, "xp": xp,
+                         "pts": 3 if gf > ga else 1 if gf == ga else 0})
 g = pd.DataFrame(rows).sort_values(["team", "i"])
 g["round"] = g.groupby("team").cumcount() + 1
 for c in ["pts", "gf", "ga", "xp"]:
