@@ -1023,6 +1023,29 @@ function bind() {
     if (e.key === "Escape" && state.selected.length && document.activeElement !== $("chart")) clearSelection();
   });
 
+  // author popover: toggle, close on outside click / Escape
+  const authorBtn = $("author-btn");
+  const authorPop = $("author-pop");
+  const setAuthor = (open) => {
+    authorBtn.setAttribute("aria-expanded", String(open));
+    authorPop.hidden = !open;
+  };
+  authorBtn.addEventListener("click", () => setAuthor(authorPop.hidden));
+  document.addEventListener("click", (e) => {
+    if (!authorPop.hidden && !e.target.closest(".author")) setAuthor(false);
+  });
+  document.addEventListener(
+    "keydown",
+    (e) => {
+      if (e.key === "Escape" && !authorPop.hidden) {
+        e.stopImmediatePropagation();
+        setAuthor(false);
+        authorBtn.focus();
+      }
+    },
+    true,
+  );
+
   // links to another season / club (e.g. a shared URL) while the page is open
   window.addEventListener("hashchange", async () => {
     const h = readHash();

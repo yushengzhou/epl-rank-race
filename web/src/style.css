@@ -66,6 +66,89 @@ a {
   cursor: pointer;
 }
 
+.author {
+  position: relative;
+  margin-left: auto;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.author-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 3px 10px 3px 4px;
+  border-radius: 999px;
+  border: 1px solid var(--grid);
+  background: var(--panel);
+  color: var(--mut);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.author-btn:hover,
+.author-btn[aria-expanded="true"] {
+  color: var(--txt);
+  border-color: var(--line);
+}
+
+.author-btn img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  image-rendering: pixelated;
+  display: block;
+}
+
+.author-pop {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 20;
+  min-width: 230px;
+  max-width: calc(100vw - 24px);
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 45%);
+  color: var(--txt);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.author-pop[hidden] {
+  display: none;
+}
+
+.author-pop dl {
+  margin: 0;
+}
+
+.author-pop dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 4px 0;
+}
+
+.author-pop dt {
+  color: var(--mut);
+}
+
+.author-pop dd {
+  margin: 0;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.author-pop hr {
+  border: 0;
+  border-top: 1px solid var(--grid);
+  margin: 6px 0;
+}
+
 h1 {
   margin: 6px 0 12px;
   font-size: clamp(19px, 2.3vw, 28px);
