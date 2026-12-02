@@ -8,6 +8,8 @@ position, and its chances of a Champions League place or relegation as they look
 
 Site: https://yushengzhou.github.io/epl-rank-race/
 
+By [@yushengzhou](https://github.com/yushengzhou)
+
 ## Data sources
 
 - [football-data.co.uk](https://www.football-data.co.uk/): match results, half-time scores, shots and
