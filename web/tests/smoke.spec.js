@@ -205,3 +205,47 @@ test("chances strip: heading, final values, no bare 0% from simulation", async (
   await expect(page.locator("#tip")).toContainText("Match 18");
   await expect(page.locator("#tip")).toContainText("relegation <1%");
 });
+
+test("author badge opens and closes a popover without covering controls", async ({ page }) => {
+  await expect(page.locator('meta[name="author"]')).toHaveAttribute("content", "yushengzhou");
+  const btn = page.getByRole("button", { name: "Author" });
+  const pop = page.locator("#author-pop");
+  await expect(btn).toBeVisible();
+  await expect(btn).toHaveAttribute("aria-expanded", "false");
+  await expect(btn.locator("img")).toHaveCSS("image-rendering", "pixelated");
+  await expect(pop).toBeHidden();
+
+  // the pill does not overlap the season select
+  const b = await btn.boundingBox();
+  const s = await page.locator("#season").boundingBox();
+  expect(b.x >= s.x + s.width || b.y >= s.y + s.height).toBe(true);
+
+  await btn.click();
+  await expect(btn).toHaveAttribute("aria-expanded", "true");
+  await expect(pop).toBeVisible();
+  await expect(pop.getByRole("link", { name: "@yushengzhou" })).toHaveAttribute(
+    "href",
+    "https://github.com/yushengzhou",
+  );
+  await expect(pop.getByRole("link", { name: "yushengzhou/epl-rank-race" })).toHaveAttribute(
+    "href",
+    "https://github.com/yushengzhou/epl-rank-race",
+  );
+  await expect(pop).not.toContainText("Homepage");
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  expect(overflow).toBeLessThanOrEqual(0);
+
+  await page.keyboard.press("Escape");
+  await expect(pop).toBeHidden();
+  await expect(btn).toBeFocused();
+  await expect(btn).toHaveAttribute("aria-expanded", "false");
+
+  await btn.click();
+  await expect(pop).toBeVisible();
+  await page.locator("footer").click();
+  await expect(pop).toBeHidden();
+
+  await btn.click();
+  await btn.click();
+  await expect(pop).toBeHidden();
+});
