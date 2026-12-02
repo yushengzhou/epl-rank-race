@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
+    <meta name="author" content="yushengzhou" />
     <meta
       name="description"
       content="Premier League seasons match by match: where every club stood, against where pre-match odds expected it to be."
@@ -17,6 +18,35 @@
         <div class="kicker">
           <label for="season">Premier League</label>
           <select id="season" aria-label="Season"></select>
+          <div class="author">
+            <button
+              type="button"
+              id="author-btn"
+              class="author-btn"
+              aria-expanded="false"
+              aria-controls="author-pop"
+            >
+              <img src="./avatar.jpg" alt="" width="24" height="24" />
+              <span>Author</span>
+            </button>
+            <div id="author-pop" class="author-pop" role="dialog" aria-label="About the author" hidden>
+              <dl>
+                <div>
+                  <dt>Author</dt>
+                  <dd><a href="https://github.com/yushengzhou" rel="noopener">@yushengzhou</a></dd>
+                </div>
+              </dl>
+              <hr />
+              <dl>
+                <div>
+                  <dt>Source</dt>
+                  <dd>
+                    <a href="https://github.com/yushengzhou/epl-rank-race" rel="noopener">yushengzhou/epl-rank-race</a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
         </div>
         <h1>Where every club stood, match by match, against where the market expected it</h1>
         <p class="lede">
